@@ -1,31 +1,31 @@
 [
   {
-    "title": "Nejzáhadnější zvířata na světě!",
-    "hook": "Věděli jste, že na Zemi existují zvířata, která vypadají jako z jiného světa?",
+    "title": "Šokující tajemství vesmíru",
+    "hook": "Co kdybych vám řekl, že ve vesmíru jsou věci, které překračují naši představivost?",
     "scenes": [
       {
-        "text": "Představte si zvíře, které vypadá jako živý dinosaur. Víte, jaké zvíře to je?",
-        "image_prompt": "Detailní záběr na ptakoještěra, majestátně létajícího nad nezaměnitelným prehistorickým krajinářstvím."
+        "text": "Věděli jste, že existují hvězdy, které jsou tak velké, že by mohly pohlcovat celé sluneční soustavy?",
+        "image_prompt": "Obrovská hvězda v chladné hlubině vesmíru, kolem ní zbytky planet a jasné svítící jádro."
       },
       {
-        "text": "Ano, mluvím o pelikánu, který má zobák, jako by mu vypadl z Jurassic Parku!",
-        "image_prompt": "Záběr na pelikána, jak elegantně krouží kolem rybářské vesnice, jeho zobák je v popředí jako hlavní postava."
+        "text": "Nebo co takhle černé díry, které pohlcují vše kolem sebe, včetně světla?",
+        "image_prompt": "Černá díra s kolem spirálujícími hvězdnými materiály, zářícími v kontrastu s temnotou."
       },
       {
-        "text": "A co takhle axolotl? Tento vodní tvor regenuje své tělo!",
-        "image_prompt": "Neobvyklý snímek axolotla ve své přirozené vodě, s jeho výraznými růžovými ploutvemi a roztomilým obličejem."
+        "text": "Ale to není všechno, podle nových teorií by mohly existovat paralelní vesmíry.",
+        "image_prompt": "Vizuál znázorňující dva vesmíry oddělené tenkou hranicí, s různými galaxiemi a planetami."
       },
       {
-        "text": "Až 95% jeho orgánů může být obnoveno. Víte, jak to dělá?",
-        "image_prompt": "Grafické znázornění regenerace orgánů axolotla s popsanými fázemi na pozadí aquaria."
+        "text": "A co víc, vesmír se neustále rozpíná rychlostí, která nás ohromuje!",
+        "image_prompt": "Zobrazují se modely vesmíru s bublinkami, které reprezentují různé galaxie vzdáleně se od sebe odloučené."
       },
       {
-        "text": "Nebo se podívejme na neuvěřitelného tardigrada, známého také jako medvědí brouk.",
-        "image_prompt": "Záběr na mikroskopického tardigrada, přežívajícího v extrémních podmínkách v detailním záběru."
+        "text": "To, co vidíme, je jen malý kousek obrovské skládačky, kterou ještě musíme rozluštit.",
+        "image_prompt": "Astronomové pracující v observatoři, sledující dalekohledem noční oblohu plnou hvězd."
       },
       {
-        "text": "Ten se dokáže přizpůsobit prakticky jakémukoli prostředí, i těm nejextrémnějším!",
-        "image_prompt": "Animace různých přírodních prostředí, kde tardigrad přežívá, včetně sopečných oblastí a hlubokého oceánu."
+        "text": "Tak co si myslíte? Je vesmír pouze jedním z mnoha, nebo jen začátkem něčeho ještě většího?",
+        "image_prompt": "Záběr z vesmíru s nekonečným množstvím hvězd, doplněný otazníkem jako symbolem tajemství."
       }
     ]
   }
