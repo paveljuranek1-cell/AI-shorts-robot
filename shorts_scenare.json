@@ -1,31 +1,31 @@
 [
   {
-    "title": "Šokující tajemství vesmíru",
-    "hook": "Co kdybych vám řekl, že ve vesmíru jsou věci, které překračují naši představivost?",
+    "title": "Nejpodivnější zvíře na světě!",
+    "hook": "Víte, které zvíře je tak podivné, že byste ho na první pohled ani nepoznali?",
     "scenes": [
       {
-        "text": "Věděli jste, že existují hvězdy, které jsou tak velké, že by mohly pohlcovat celé sluneční soustavy?",
-        "image_prompt": "Obrovská hvězda v chladné hlubině vesmíru, kolem ní zbytky planet a jasné svítící jádro."
+        "text": "Dnes vám ukážeme jedno z nejpodivnějších zvířat na planetě.",
+        "image_prompt": "barevný, surrealistický les s podivným zvířetem s dlouhými končetinami a neobvyklým zbarvením, které se pohybuje mezi stromy"
       },
       {
-        "text": "Nebo co takhle černé díry, které pohlcují vše kolem sebe, včetně světla?",
-        "image_prompt": "Černá díra s kolem spirálujícími hvězdnými materiály, zářícími v kontrastu s temnotou."
+        "text": "Toto zvíře je axolotl, známé také jako mexický čichavec.",
+        "image_prompt": "detailní záběr na axolotla plavoucího v akváriu, s jeho charakteristickými žábrami a širokým úsměvem"
       },
       {
-        "text": "Ale to není všechno, podle nových teorií by mohly existovat paralelní vesmíry.",
-        "image_prompt": "Vizuál znázorňující dva vesmíry oddělené tenkou hranicí, s různými galaxiemi a planetami."
+        "text": "Ale to, co z něj dělá opravdu zvláštního, je jeho schopnost regenerace.",
+        "image_prompt": "grafika znázorňující axolotla, který se regeneruje, zatímco z jeho těla vyrůstají nové končetiny a části"
       },
       {
-        "text": "A co víc, vesmír se neustále rozpíná rychlostí, která nás ohromuje!",
-        "image_prompt": "Zobrazují se modely vesmíru s bublinkami, které reprezentují různé galaxie vzdáleně se od sebe odloučené."
+        "text": "Může regenerovat celé končetiny, a dokonce i části srdce a mozku!",
+        "image_prompt": "animovaná sekvence zobrazení axolotla, jak odrůstá chybějící končetinu, s jasným pozadím"
       },
       {
-        "text": "To, co vidíme, je jen malý kousek obrovské skládačky, kterou ještě musíme rozluštit.",
-        "image_prompt": "Astronomové pracující v observatoři, sledující dalekohledem noční oblohu plnou hvězd."
+        "text": "To znamená, že toto zvíře v podstatě nikdy nestárne a může žít desítky let.",
+        "image_prompt": "axolotl v klidné vodě s vyzařujícím světlem, ilustrující dlouhověkost a věčnost"
       },
       {
-        "text": "Tak co si myslíte? Je vesmír pouze jedním z mnoha, nebo jen začátkem něčeho ještě většího?",
-        "image_prompt": "Záběr z vesmíru s nekonečným množstvím hvězd, doplněný otazníkem jako symbolem tajemství."
+        "text": "Zajímavé, že? Příroda je plná překvapení, jako je tento úžasný axolotl!",
+        "image_prompt": "záběr na axolotla s pozadím živé přírody, doplněné o atmosférickou hudbu a nápis 'Příroda je kouzelná!'"
       }
     ]
   }
