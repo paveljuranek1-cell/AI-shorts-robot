@@ -1,31 +1,31 @@
 [
   {
-    "title": "Nejpodivnější zvíře na světě!",
-    "hook": "Víte, které zvíře je tak podivné, že byste ho na první pohled ani nepoznali?",
+    "title": "Neuvěřitelné tajemství vesmíru!",
+    "hook": "Víte, že existuje oblast ve vesmíru, kde čas plyne jinak?",
     "scenes": [
       {
-        "text": "Dnes vám ukážeme jedno z nejpodivnějších zvířat na planetě.",
-        "image_prompt": "barevný, surrealistický les s podivným zvířetem s dlouhými končetinami a neobvyklým zbarvením, které se pohybuje mezi stromy"
+        "text": "Vítejte ve fascinujícím světě vědy a vesmíru!",
+        "image_prompt": "Pozadí temného vesmíru s hvězdami a planetami, v popředí animovaný portrét nadšeného vědce."
       },
       {
-        "text": "Toto zvíře je axolotl, známé také jako mexický čichavec.",
-        "image_prompt": "detailní záběr na axolotla plavoucího v akváriu, s jeho charakteristickými žábrami a širokým úsměvem"
+        "text": "Dokážete si představit, že kolem černé díry čas zpomaluje?",
+        "image_prompt": "Dramatická animace černé díry s kolem rotujícími hvězdami a zakřiveným prostorem."
       },
       {
-        "text": "Ale to, co z něj dělá opravdu zvláštního, je jeho schopnost regenerace.",
-        "image_prompt": "grafika znázorňující axolotla, který se regeneruje, zatímco z jeho těla vyrůstají nové končetiny a části"
+        "text": "Když se blížíte k černé díře, jedná se o doslova časovou pasti!",
+        "image_prompt": "Osobní pohled na loď blížící se k černé díře, s viditelným zakřivením okolního prostoru."
       },
       {
-        "text": "Může regenerovat celé končetiny, a dokonce i části srdce a mozku!",
-        "image_prompt": "animovaná sekvence zobrazení axolotla, jak odrůstá chybějící končetinu, s jasným pozadím"
+        "text": "A teď si představte, že pro vás by to mohlo trvat jen pár minut, zatímco na Zemi by uběhly roky.",
+        "image_prompt": "Animace časového hodinek zastavujících se, zatímco země se otáčí na pozadí."
       },
       {
-        "text": "To znamená, že toto zvíře v podstatě nikdy nestárne a může žít desítky let.",
-        "image_prompt": "axolotl v klidné vodě s vyzařujícím světlem, ilustrující dlouhověkost a věčnost"
+        "text": "Jestli chcete vidět, co se stane, když překročíte horizont událostí, sledujte dál!",
+        "image_prompt": "Futuristická animace průchodu horizontem událostí s jasným a barevným efektem."
       },
       {
-        "text": "Zajímavé, že? Příroda je plná překvapení, jako je tento úžasný axolotl!",
-        "image_prompt": "záběr na axolotla s pozadím živé přírody, doplněné o atmosférickou hudbu a nápis 'Příroda je kouzelná!'"
+        "text": "Vesmír je plný tajemství, které čekají na objevení. Co nás ještě překvapí?",
+        "image_prompt": "Úchvatná panoráma hvězdné oblohy s barevnými mlhovinami a vzdálenými galaxiemi."
       }
     ]
   }
