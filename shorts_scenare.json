@@ -1,31 +1,31 @@
 [
   {
-    "title": "Neuvěřitelné tajemství vesmíru!",
-    "hook": "Víte, že existuje oblast ve vesmíru, kde čas plyne jinak?",
+    "title": "Neuvěřitelné šokující fakta o zvířatech!",
+    "hook": "Věděli jste, že některá zvířata mají schopnosti, které vás naprosto ohromí?",
     "scenes": [
       {
-        "text": "Vítejte ve fascinujícím světě vědy a vesmíru!",
-        "image_prompt": "Pozadí temného vesmíru s hvězdami a planetami, v popředí animovaný portrét nadšeného vědce."
+        "text": "Připravte se na šokující fakta o zvířatech, která vás dostanou!",
+        "image_prompt": "dramatická scéna s barevným pozadím, které zobrazuje různé fascinující zvířata, jako jsou chameleoni, medúzy a ptáci, s akčním záběrem"
       },
       {
-        "text": "Dokážete si představit, že kolem černé díry čas zpomaluje?",
-        "image_prompt": "Dramatická animace černé díry s kolem rotujícími hvězdami a zakřiveným prostorem."
+        "text": "Například, věděli jste, že chameleoni dokážou měnit barvy podle svých emocí?",
+        "image_prompt": "detailní záběr chameleona, který mění barvy na stromě, s živou a dynamickou grafikou"
       },
       {
-        "text": "Když se blížíte k černé díře, jedná se o doslova časovou pasti!",
-        "image_prompt": "Osobní pohled na loď blížící se k černé díře, s viditelným zakřivením okolního prostoru."
+        "text": "A co třeba medúzy? Některé z nich jsou prakticky nesmrtelné!",
+        "image_prompt": " krásná medúza plovoucí v čisté vodě, její transparentní tělo třpytí se ve světle, s magickým efektivním animovaným pozadím"
       },
       {
-        "text": "A teď si představte, že pro vás by to mohlo trvat jen pár minut, zatímco na Zemi by uběhly roky.",
-        "image_prompt": "Animace časového hodinek zastavujících se, zatímco země se otáčí na pozadí."
+        "text": "Věděli jste, že sloni dokážou cítit vibrace ze země až na vzdálenost 6 km?",
+        "image_prompt": "silný slon v přírodě, stojící na otevřeném prostranství, s ilustracemi vibrací zobrazujícími se kolem něj"
       },
       {
-        "text": "Jestli chcete vidět, co se stane, když překročíte horizont událostí, sledujte dál!",
-        "image_prompt": "Futuristická animace průchodu horizontem událostí s jasným a barevným efektem."
+        "text": "A nakonec, krabi dokážou chodit zpět na stranu díky speciálním kloubům v nohách!",
+        "image_prompt": "záběr kraba, který rychle běží po pláži, se soustředěním na jeho pohyby, zvýrazněné grafickými efekty"
       },
       {
-        "text": "Vesmír je plný tajemství, které čekají na objevení. Co nás ještě překvapí?",
-        "image_prompt": "Úchvatná panoráma hvězdné oblohy s barevnými mlhovinami a vzdálenými galaxiemi."
+        "text": "Tak co, které zvíře vás nejvíc překvapilo? Napište nám do komentářů!",
+        "image_prompt": "záběry různých zvířat s otázkou na obrazovce, barevné a atraktivní, s výzvou k akci v dolní části"
       }
     ]
   }
