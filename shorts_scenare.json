@@ -1,31 +1,31 @@
 [
   {
-    "title": "Neuvěřitelné šokující fakta o vesmíru!",
-    "hook": "Věděli jste, že ve vesmíru může být více hvězd než zrnek písku na všech plážích Země?",
+    "title": "Neuvěřitelné tajemství v oceánu, které vás ohromí!",
+    "hook": "Věděli jste, že v našem oceánu se skrývá místo, které dosud nebylo prozkoumáno?",
     "scenes": [
       {
-        "text": "Představte si nekonečné prázdno s milióny hvězd svítících na obloze.",
-        "image_prompt": "noční obloha plná jasných hvězd, galaxie a komety, s dramatickým osvětlením a rozostřeným pozadím."
+        "text": "Na dně oceánu je oblast, kde fyzikální zákony neplatí tak, jak si myslíme.",
+        "image_prompt": "Pohled na temné hlubiny oceánu s fascinujícími živými tvory, objevujícími se v modro-černé vodě, osvětlené slabým světlem."
       },
       {
-        "text": "Vědci odhadují, že existuje přes 100 miliard galaxií!",
-        "image_prompt": "vizualizace různých galaxií s barevnými spirálami a jasnými jádry, zobrazené v dynamické animaci."
+        "text": "Toto místo se nazývá \"zóna ticha\" a je plná záhad.",
+        "image_prompt": "Mapka oceánu s vyznačenou zónou ticha, na které jsou symboly tajemných podmořských struktur."
       },
       {
-        "text": "A víte, jaké je tajemství temné hmoty?",
-        "image_prompt": "ilustrace vědeckého laboratoře s modely temné hmoty a holografickými projekcemi, které fascinují vědce."
+        "text": "Existují zvěsti o obrovských mořských tvorech, kteří tam žijí.",
+        "image_prompt": "Obrovský podvodní gigant, jako je obrovský chobotnice, plavající v hlubokém oceánu s dramatickým osvětlením."
       },
       {
-        "text": "Temná hmota tvoří asi 27% vesmíru, ale nikdo ji nikdy neviděl!",
-        "image_prompt": "skupina astronomů na observatoři, v pozadí teleskop směřující k obloze, s dramatickým nasvícením."
+        "text": "Nedávné technologie nám umožnily nahlédnout dovnitř, ale stále jsme jen na povrchu.",
+        "image_prompt": "Podvodní dron snímající neznámé světlo v hlubokém moři s rádiovým signálem na obrazovce."
       },
       {
-        "text": "A co černé díry? Může jich být nekonečně mnoho!",
-        "image_prompt": "záběr na černou díru s vyzařujícími účinky a spirálou vyplývající z jejího okolí, dramatičtěji osvětlený."
+        "text": "Co všechno se tam ještě ukrývá? Možná i zbytky Atlantis?",
+        "image_prompt": "Mýtické město Atlantis obklopené korálovými útesy, s podvodními sochami a městskou strukturou, ztracenou v hlubinách."
       },
       {
-        "text": "Ve vesmíru se dějí šílené věci - od mimozemských civilizací po pulsující neutronové hvězdy.",
-        "image_prompt": "rámečkový přehled různých jevů vesmíru, jako jsou pulsary a fiktivní mimozemšťané, s pestrými barvami a rychlými přechody."
+        "text": "Zůstaňte s námi a objevujte tajemství těchto neprozkoumaných míst.",
+        "image_prompt": "Skupina vědců v podvodním salonu, obklopená futuristickými technologiemi, sledující monitor s obrázky z hlubin oceánu."
       }
     ]
   }
