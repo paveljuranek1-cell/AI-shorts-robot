@@ -1,31 +1,31 @@
 [
   {
-    "title": "Neuvěřitelné tajemství v oceánu, které vás ohromí!",
-    "hook": "Věděli jste, že v našem oceánu se skrývá místo, které dosud nebylo prozkoumáno?",
+    "title": "Neuvěřitelné tajemství vesmíru: Černé díry",
+    "hook": "Věděli jste, že existují černé díry, které dokážou pohltnout celá hvězdná soustředění?",
     "scenes": [
       {
-        "text": "Na dně oceánu je oblast, kde fyzikální zákony neplatí tak, jak si myslíme.",
-        "image_prompt": "Pohled na temné hlubiny oceánu s fascinujícími živými tvory, objevujícími se v modro-černé vodě, osvětlené slabým světlem."
+        "text": "Černé díry jsou jedny z nejzáhadnějších objektů ve vesmíru. Jak vznikají?",
+        "image_prompt": "Impozantní záběr na vesmírné prostory s hvězdami a dramatickými černými dírami, které vábí okolní materiál."
       },
       {
-        "text": "Toto místo se nazývá \"zóna ticha\" a je plná záhad.",
-        "image_prompt": "Mapka oceánu s vyznačenou zónou ticha, na které jsou symboly tajemných podmořských struktur."
+        "text": "Vytvoří se, když vyhoří obrovská hvězda a její jádro se zhroutí pod vlastní vahou.",
+        "image_prompt": "Detailní záběr na explodující supernovu, následovanou temným místem se spirálovými prsty materiálu směřujícími do černé díry."
       },
       {
-        "text": "Existují zvěsti o obrovských mořských tvorech, kteří tam žijí.",
-        "image_prompt": "Obrovský podvodní gigant, jako je obrovský chobotnice, plavající v hlubokém oceánu s dramatickým osvětlením."
+        "text": "Jejich gravitace je tak silná, že dokonce ani světlo nemůže uniknout.",
+        "image_prompt": "Grafické znázornění černé díry s viditelnými paprsky světla, které zmizí v okolí horizontu událostí."
       },
       {
-        "text": "Nedávné technologie nám umožnily nahlédnout dovnitř, ale stále jsme jen na povrchu.",
-        "image_prompt": "Podvodní dron snímající neznámé světlo v hlubokém moři s rádiovým signálem na obrazovce."
+        "text": "Existují dokonce i supermasivní černé díry, které mohou mít hmotnost milionkrát větší než naše Slunce.",
+        "image_prompt": "Obraz supermasivní černé díry v srdci galaxie, obklopené hvězdami a prachovými oblaky."
       },
       {
-        "text": "Co všechno se tam ještě ukrývá? Možná i zbytky Atlantis?",
-        "image_prompt": "Mýtické město Atlantis obklopené korálovými útesy, s podvodními sochami a městskou strukturou, ztracenou v hlubinách."
+        "text": "Jak víme, co se ve skutečnosti nachází uvnitř? Odpověď je, že nikdo to neví.",
+        "image_prompt": "Záběr na skupinu vědců sledujících složité grafy a data na obrazovkách, při diskutování o tajemství černých dír."
       },
       {
-        "text": "Zůstaňte s námi a objevujte tajemství těchto neprozkoumaných míst.",
-        "image_prompt": "Skupina vědců v podvodním salonu, obklopená futuristickými technologiemi, sledující monitor s obrázky z hlubin oceánu."
+        "text": "Ale jedno je jisté – vesmír nás neustále překvapuje svými záhadami.",
+        "image_prompt": "Záběry na vzrušené diváky na hvězdářské akci, sledující dalekohledem noční oblohu plnou hvězd a galaxie."
       }
     ]
   }
