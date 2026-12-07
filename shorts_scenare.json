@@ -1,31 +1,31 @@
 [
   {
-    "title": "Neuvěřitelné tajemství vesmíru: Černé díry",
-    "hook": "Věděli jste, že existují černé díry, které dokážou pohltnout celá hvězdná soustředění?",
+    "title": "Neuvěřitelné tajemství v vesmíru!",
+    "hook": "Věděli jste, že ve vesmíru existuje místo, kde se čas zastavuje?",
     "scenes": [
       {
-        "text": "Černé díry jsou jedny z nejzáhadnějších objektů ve vesmíru. Jak vznikají?",
-        "image_prompt": "Impozantní záběr na vesmírné prostory s hvězdami a dramatickými černými dírami, které vábí okolní materiál."
+        "text": "Představte si černou díru! To je místo, kde gravitace je tak silná, že nedokáže uniknout ani světlo.",
+        "image_prompt": "náhled na černou díru v hlubokém vesmíru, s hvězdami kolem a zářivým disku spirálovitých galaxií v pozadí"
       },
       {
-        "text": "Vytvoří se, když vyhoří obrovská hvězda a její jádro se zhroutí pod vlastní vahou.",
-        "image_prompt": "Detailní záběr na explodující supernovu, následovanou temným místem se spirálovými prsty materiálu směřujícími do černé díry."
+        "text": "Kolem černých děr se nachází tzv. horizont událostí. Pokud do něj vkročíte, už nikdy se nevrátíte!",
+        "image_prompt": "animace, jak objekt padá do černé díry a mizí za horizontem událostí"
       },
       {
-        "text": "Jejich gravitace je tak silná, že dokonce ani světlo nemůže uniknout.",
-        "image_prompt": "Grafické znázornění černé díry s viditelnými paprsky světla, které zmizí v okolí horizontu událostí."
+        "text": "Ale počkejte, to není všechno! Vědci věří, že stáhnutí času v těchto oblastech by mohlo vést k cestování časem!",
+        "image_prompt": "vědec s rozměrným panelem, na kterém ukazuje grafy a vzorce související s teoriemi časoprostoru"
       },
       {
-        "text": "Existují dokonce i supermasivní černé díry, které mohou mít hmotnost milionkrát větší než naše Slunce.",
-        "image_prompt": "Obraz supermasivní černé díry v srdci galaxie, obklopené hvězdami a prachovými oblaky."
+        "text": "Představte si, že bychom mohli cestovat do minulosti! Jaké by to bylo setkat se s dinosaury?",
+        "image_prompt": "barevná ilustrace dinosaurů v prehistorické krajině, slunce svítí a stromy se houpou ve větru"
       },
       {
-        "text": "Jak víme, co se ve skutečnosti nachází uvnitř? Odpověď je, že nikdo to neví.",
-        "image_prompt": "Záběr na skupinu vědců sledujících složité grafy a data na obrazovkách, při diskutování o tajemství černých dír."
+        "text": "Ano, černé díry nás fascinuji, ale zůstávají také jedním z největších tajemství vesmíru.",
+        "image_prompt": "pohled na vesmír s mnoha černými dírami a galaxiemi rozptýlenými po tmavém pozadí"
       },
       {
-        "text": "Ale jedno je jisté – vesmír nás neustále překvapuje svými záhadami.",
-        "image_prompt": "Záběry na vzrušené diváky na hvězdářské akci, sledující dalekohledem noční oblohu plnou hvězd a galaxie."
+        "text": "Co myslíte? Měli bychom se snažit je prozkoumat? Napište nám do komentářů!",
+        "image_prompt": "obrázek moderního teleskopu směřujícího k noční obloze, s lidmi v pozadí sledujícími vesmír"
       }
     ]
   }
