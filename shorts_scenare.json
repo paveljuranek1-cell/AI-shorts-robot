@@ -1,31 +1,31 @@
 [
   {
-    "title": "Neuvěřitelné tajemství v vesmíru!",
-    "hook": "Věděli jste, že ve vesmíru existuje místo, kde se čas zastavuje?",
+    "title": "Neuvěřitelné tajemství o včelách!",
+    "hook": "Věděli jste, že včely mají vynikající paměť a dokáží rozpoznat tváře?",
     "scenes": [
       {
-        "text": "Představte si černou díru! To je místo, kde gravitace je tak silná, že nedokáže uniknout ani světlo.",
-        "image_prompt": "náhled na černou díru v hlubokém vesmíru, s hvězdami kolem a zářivým disku spirálovitých galaxií v pozadí"
+        "text": "Tyto malé, ale úžasné tvory jsou klíčem k našemu ekosystému.",
+        "image_prompt": "Detailní záběr na včely v letu kolem květů, zachycující jejich rychlé a precizní pohyby."
       },
       {
-        "text": "Kolem černých děr se nachází tzv. horizont událostí. Pokud do něj vkročíte, už nikdy se nevrátíte!",
-        "image_prompt": "animace, jak objekt padá do černé díry a mizí za horizontem událostí"
+        "text": "Včely mají schopnost se učit a pamatovat si složité vzory.",
+        "image_prompt": "Animace znázorňující včelu, jak se orientuje v kvetoucí zahradě a zapamatuje si místa s nektarem."
       },
       {
-        "text": "Ale počkejte, to není všechno! Vědci věří, že stáhnutí času v těchto oblastech by mohlo vést k cestování časem!",
-        "image_prompt": "vědec s rozměrným panelem, na kterém ukazuje grafy a vzorce související s teoriemi časoprostoru"
+        "text": "Můžou také zapamatovat obličeje lidí! Jak je to možné?",
+        "image_prompt": "Záběr na včelu sedící na prstu člověka, který se usmívá a v pozadí vidíme rozmazanou zahrádku."
       },
       {
-        "text": "Představte si, že bychom mohli cestovat do minulosti! Jaké by to bylo setkat se s dinosaury?",
-        "image_prompt": "barevná ilustrace dinosaurů v prehistorické krajině, slunce svítí a stromy se houpou ve větru"
+        "text": "Včely komunikují prostřednictvím tance, aby informovaly ostatní!",
+        "image_prompt": "Záběr na včely provádějící 'taneční' pohyby uvnitř úlu, s dramatickým osvětlením."
       },
       {
-        "text": "Ano, černé díry nás fascinuji, ale zůstávají také jedním z největších tajemství vesmíru.",
-        "image_prompt": "pohled na vesmír s mnoha černými dírami a galaxiemi rozptýlenými po tmavém pozadí"
+        "text": "I přes svou malou velikost mají obrovský vliv na naše životy.",
+        "image_prompt": "Vizuál ukazující rozdílné plodiny a květiny, které závisí na opylování včelami."
       },
       {
-        "text": "Co myslíte? Měli bychom se snažit je prozkoumat? Napište nám do komentářů!",
-        "image_prompt": "obrázek moderního teleskopu směřujícího k noční obloze, s lidmi v pozadí sledujícími vesmír"
+        "text": "Ochráníte včely, ochránite celý ekosystém! Přemýšlejte o tom.",
+        "image_prompt": "Záběr na krásnou přírodní krajinu s rozkvetlými květinami a aktivními včelami, doplněný emotivním pozadím."
       }
     ]
   }
