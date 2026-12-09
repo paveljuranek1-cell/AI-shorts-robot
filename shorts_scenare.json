@@ -1,31 +1,31 @@
 [
   {
-    "title": "Neuvěřitelné tajemství o včelách!",
-    "hook": "Věděli jste, že včely mají vynikající paměť a dokáží rozpoznat tváře?",
+    "title": "5 šokujících faktů o vesmíru, které vás ohromí!",
+    "hook": "Věděli jste, že vesmír může být ještě podivnější, než si dokážete představit?",
     "scenes": [
       {
-        "text": "Tyto malé, ale úžasné tvory jsou klíčem k našemu ekosystému.",
-        "image_prompt": "Detailní záběr na včely v letu kolem květů, zachycující jejich rychlé a precizní pohyby."
+        "text": "Vesmír se rozpíná rychlostí, kterou si nedokážete ani představit. Každou sekundu! Jak to ovlivňuje naši realitu?",
+        "image_prompt": "jedinečný pohled na nekonečný vesmír s padajícími hvězdami a rozplývajícími se galaxiemi, temná modrá a fialová barva"
       },
       {
-        "text": "Včely mají schopnost se učit a pamatovat si složité vzory.",
-        "image_prompt": "Animace znázorňující včelu, jak se orientuje v kvetoucí zahradě a zapamatuje si místa s nektarem."
+        "text": "Na Marsu existují obrovské kaňony. Takhle hluboké jsou, že by se do nich vešla celá Amerika!",
+        "image_prompt": "velký kaňon na Marsu, s dramatickými útesy a červenou půdou, které kontrastují s modrou oblohou"
       },
       {
-        "text": "Můžou také zapamatovat obličeje lidí! Jak je to možné?",
-        "image_prompt": "Záběr na včelu sedící na prstu člověka, který se usmívá a v pozadí vidíme rozmazanou zahrádku."
+        "text": "Vědci odhadují, že ve vesmíru je víc hvězd než zrnek písku na všech plážích Země.",
+        "image_prompt": "záběr na pláž s mnoha zrny písku a na obloze tisíce hvězd, s uměleckým rozostřením"
       },
       {
-        "text": "Včely komunikují prostřednictvím tance, aby informovaly ostatní!",
-        "image_prompt": "Záběr na včely provádějící 'taneční' pohyby uvnitř úlu, s dramatickým osvětlením."
+        "text": "Existují galaxie, které se nikdy nesetkají s naší. Jejich cesta je pro nás navždy uzavřená!",
+        "image_prompt": "dvě galaxie, které se navzájem míjí v kosmickém prostoru, se zářícími barvami a efektem rozostření"
       },
       {
-        "text": "I přes svou malou velikost mají obrovský vliv na naše životy.",
-        "image_prompt": "Vizuál ukazující rozdílné plodiny a květiny, které závisí na opylování včelami."
+        "text": "Někde ve vesmíru existuje planeta, kde prší železo. Ano, čtete správně!",
+        "image_prompt": "fantastická planeta s temnou oblohou a železnými kapkami pršícími na povrch, s dramatickým osvětlením"
       },
       {
-        "text": "Ochráníte včely, ochránite celý ekosystém! Přemýšlejte o tom.",
-        "image_prompt": "Záběr na krásnou přírodní krajinu s rozkvetlými květinami a aktivními včelami, doplněný emotivním pozadím."
+        "text": "Tak co, připraveni na další dobrodružství v neznámu? Zůstávejte s námi a objevujte více záhad vesmíru!",
+        "image_prompt": "podívaná na astronauta ve vesmíru, jak hledí na Zemi z dálky, s hvězdami okolo"
       }
     ]
   }
