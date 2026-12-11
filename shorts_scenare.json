@@ -1,31 +1,31 @@
 [
   {
-    "title": "5 šokujících faktů o vesmíru, které vás ohromí!",
-    "hook": "Věděli jste, že vesmír může být ještě podivnější, než si dokážete představit?",
+    "title": "Neuvěřitelné zvířecí schopnosti: Zvířata, která vás ohromí!",
+    "hook": "Věděli jste, že existují zvířata, jejichž schopnosti vás doslova šokují?",
     "scenes": [
       {
-        "text": "Vesmír se rozpíná rychlostí, kterou si nedokážete ani představit. Každou sekundu! Jak to ovlivňuje naši realitu?",
-        "image_prompt": "jedinečný pohled na nekonečný vesmír s padajícími hvězdami a rozplývajícími se galaxiemi, temná modrá a fialová barva"
+        "text": "Podívejte se na chameleona, který mění barvy během několika vteřin. Jak to dělá?",
+        "image_prompt": "Chameleon na větvi, jak dramaticky mění barvu, pozadí s obrázky tropického lesa."
       },
       {
-        "text": "Na Marsu existují obrovské kaňony. Takhle hluboké jsou, že by se do nich vešla celá Amerika!",
-        "image_prompt": "velký kaňon na Marsu, s dramatickými útesy a červenou půdou, které kontrastují s modrou oblohou"
+        "text": "A co takhle delfíni? Ti komunikují pomocí zvuků, které slyšíme až na kilometry daleko!",
+        "image_prompt": "Podvodní záběr delfínů, jak skáčou nad hladinou, s bublinkami a slunečními paprsky procházejícími vodou."
       },
       {
-        "text": "Vědci odhadují, že ve vesmíru je víc hvězd než zrnek písku na všech plážích Země.",
-        "image_prompt": "záběr na pláž s mnoha zrny písku a na obloze tisíce hvězd, s uměleckým rozostřením"
+        "text": "A co je ještě šílenější? Včely dokážou rozpoznat lidské obličeje. Jak to dělají?",
+        "image_prompt": "Detailní záběr včely sedící na květině, s pozadím plným barevných květin v parku."
       },
       {
-        "text": "Existují galaxie, které se nikdy nesetkají s naší. Jejich cesta je pro nás navždy uzavřená!",
-        "image_prompt": "dvě galaxie, které se navzájem míjí v kosmickém prostoru, se zářícími barvami a efektem rozostření"
+        "text": "Nebo se podívejte na kočky! Ty si pamatují, kde schovaly své hračky i po týdnech.",
+        "image_prompt": "Kočka s jasnýma očima, jak pátrá pod nábytkem, pozadí obývacího pokoje s hračkami rozptýlenými po zemi."
       },
       {
-        "text": "Někde ve vesmíru existuje planeta, kde prší železo. Ano, čtete správně!",
-        "image_prompt": "fantastická planeta s temnou oblohou a železnými kapkami pršícími na povrch, s dramatickým osvětlením"
+        "text": "A pamatujte na ptáky! Některé druhy ptáků dokáží napodobit i lidskou řeč. To je opravdu fascinující, že?",
+        "image_prompt": "Papoušek, jak mluví s úsměvem na tváři člověka, s barevnými stěnami v pozadí."
       },
       {
-        "text": "Tak co, připraveni na další dobrodružství v neznámu? Zůstávejte s námi a objevujte více záhad vesmíru!",
-        "image_prompt": "podívaná na astronauta ve vesmíru, jak hledí na Zemi z dálky, s hvězdami okolo"
+        "text": "Svět zvířat je plný překvapení, a toto je jen špička ledovce. Jaké další schopnosti vás šokovaly?",
+        "image_prompt": "Kompilace různých zvířat v rychlém sledu, divoká příroda na pozadí s různorodými živočichy."
       }
     ]
   }
