@@ -1,31 +1,31 @@
 [
   {
-    "title": "Šokující fakta o vesmíru!",
-    "hook": "Věděli jste, že vesmír má ohromující tajemství, která vás ohromí?",
+    "title": "Nejpodivnější zvířata na světě",
+    "hook": "Věděli jste, že existuje živočich, který dokáže přežít i v kosmu?",
     "scenes": [
       {
-        "text": "Veselost a tajemství vesmíru jsou neuvěřitelné!",
-        "image_prompt": "Nádherný záběr na rozlehlý vesmír, hvězdné pole s jasnými hvězdami a mlhovinami v pozadí."
+        "text": "Představujeme vám tardigrady, známé také jako medvídci. Tito malí tvorové dokážou přežít extrémní podmínky.",
+        "image_prompt": "ultra detailní záběr na mikroskopické zvíře - tardigrada, ve vodě, s barevnými detaily a podivnými tvary těla."
       },
       {
-        "text": "Víte, že každou sekundu ve vesmíru umírá přibližně 100 milionů hvězd?",
-        "image_prompt": "Animace hvězdného nebe, kde se z nebe pomalu vytrácejí a zanikají hvězdy."
+        "text": "Tardigrady mohou přežít i teploty od -272 do 150 stupňů Celsia.",
+        "image_prompt": "vizuálně dramatický graf znázorňující teplotní rozsah, s medvídky přežívajícími v extrémních podmínkách."
       },
       {
-        "text": "A co říkat o černých dírách? Jsou tak silné, že dokážou pohlcovat i světlo!",
-        "image_prompt": "Pohled na černou díru s okolními hvězdami, které se k ní přitahují a deformují světlo."
+        "text": "Jak se brání? Odpovídají na stres tím, že se dehydratovali a ztvrdnou.",
+        "image_prompt": "animace tardigrada, jak se proces dehydratace transformuje do tvrdého stavu, se změnami barev a textur."
       },
       {
-        "text": "Nebo třeba, že existují galaxie, které se k sobě navzájem srážejí rychlostí milionů kilometrů za hodinu?",
-        "image_prompt": "Vizualizace srážejících se galaxií, ohromná výbuch a jasné barvy."
+        "text": "Tito malí hrdinové dokonce přežili ve vakuum a radiaci v kosmu!",
+        "image_prompt": "vizuální zobrazení tardigrada v prostředí kosmu, obklopeného hvězdami a planetami, s dramatickou atmosférou."
       },
       {
-        "text": "A víte, že v našem vesmíru je více hvězd než všech zrn písku na Zemi?",
-        "image_prompt": "Záběr na mořský břeh s tisíci zrny písku, které se pomalu přetváří na hvězdné pole."
+        "text": "Představte si, kolik tajemství vesmíru tají další zvířata, která ještě neznáme!",
+        "image_prompt": "mystický pohled na neznámá zvířata ve fantastické krajině, obklopená záhadnými světly a barvami."
       },
       {
-        "text": "Vesmír je plný šokujících tajemství, co ještě neznáme?",
-        "image_prompt": "Záběr na astronauta v otevřeném vesmíru s pohledem na Zemi v dálce, symbolizující nekonečné možnosti objevování."
+        "text": "Sledujte nás pro další fascinující fakta z říše zvířat a přírody!",
+        "image_prompt": "grafika se sloganem 'Sledujte nás pro více' s obrázky různých podivných zvířat, jako jsou axolotli a lebky draků."
       }
     ]
   }
