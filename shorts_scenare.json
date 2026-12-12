@@ -1,31 +1,31 @@
 [
   {
-    "title": "Neuvěřitelné zvířecí schopnosti: Zvířata, která vás ohromí!",
-    "hook": "Věděli jste, že existují zvířata, jejichž schopnosti vás doslova šokují?",
+    "title": "Šokující fakta o vesmíru!",
+    "hook": "Věděli jste, že vesmír má ohromující tajemství, která vás ohromí?",
     "scenes": [
       {
-        "text": "Podívejte se na chameleona, který mění barvy během několika vteřin. Jak to dělá?",
-        "image_prompt": "Chameleon na větvi, jak dramaticky mění barvu, pozadí s obrázky tropického lesa."
+        "text": "Veselost a tajemství vesmíru jsou neuvěřitelné!",
+        "image_prompt": "Nádherný záběr na rozlehlý vesmír, hvězdné pole s jasnými hvězdami a mlhovinami v pozadí."
       },
       {
-        "text": "A co takhle delfíni? Ti komunikují pomocí zvuků, které slyšíme až na kilometry daleko!",
-        "image_prompt": "Podvodní záběr delfínů, jak skáčou nad hladinou, s bublinkami a slunečními paprsky procházejícími vodou."
+        "text": "Víte, že každou sekundu ve vesmíru umírá přibližně 100 milionů hvězd?",
+        "image_prompt": "Animace hvězdného nebe, kde se z nebe pomalu vytrácejí a zanikají hvězdy."
       },
       {
-        "text": "A co je ještě šílenější? Včely dokážou rozpoznat lidské obličeje. Jak to dělají?",
-        "image_prompt": "Detailní záběr včely sedící na květině, s pozadím plným barevných květin v parku."
+        "text": "A co říkat o černých dírách? Jsou tak silné, že dokážou pohlcovat i světlo!",
+        "image_prompt": "Pohled na černou díru s okolními hvězdami, které se k ní přitahují a deformují světlo."
       },
       {
-        "text": "Nebo se podívejte na kočky! Ty si pamatují, kde schovaly své hračky i po týdnech.",
-        "image_prompt": "Kočka s jasnýma očima, jak pátrá pod nábytkem, pozadí obývacího pokoje s hračkami rozptýlenými po zemi."
+        "text": "Nebo třeba, že existují galaxie, které se k sobě navzájem srážejí rychlostí milionů kilometrů za hodinu?",
+        "image_prompt": "Vizualizace srážejících se galaxií, ohromná výbuch a jasné barvy."
       },
       {
-        "text": "A pamatujte na ptáky! Některé druhy ptáků dokáží napodobit i lidskou řeč. To je opravdu fascinující, že?",
-        "image_prompt": "Papoušek, jak mluví s úsměvem na tváři člověka, s barevnými stěnami v pozadí."
+        "text": "A víte, že v našem vesmíru je více hvězd než všech zrn písku na Zemi?",
+        "image_prompt": "Záběr na mořský břeh s tisíci zrny písku, které se pomalu přetváří na hvězdné pole."
       },
       {
-        "text": "Svět zvířat je plný překvapení, a toto je jen špička ledovce. Jaké další schopnosti vás šokovaly?",
-        "image_prompt": "Kompilace různých zvířat v rychlém sledu, divoká příroda na pozadí s různorodými živočichy."
+        "text": "Vesmír je plný šokujících tajemství, co ještě neznáme?",
+        "image_prompt": "Záběr na astronauta v otevřeném vesmíru s pohledem na Zemi v dálce, symbolizující nekonečné možnosti objevování."
       }
     ]
   }
