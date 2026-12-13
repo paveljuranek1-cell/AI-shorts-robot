@@ -1,31 +1,31 @@
 [
   {
-    "title": "Nejpodivnější zvířata na světě",
-    "hook": "Věděli jste, že existuje živočich, který dokáže přežít i v kosmu?",
+    "title": "Nejpodivnější zvířata, která jste nikdy neviděli!",
+    "hook": "Věděli jste, že existují zvířata, která vypadají jako z jiného světa?",
     "scenes": [
       {
-        "text": "Představujeme vám tardigrady, známé také jako medvídci. Tito malí tvorové dokážou přežít extrémní podmínky.",
-        "image_prompt": "ultra detailní záběr na mikroskopické zvíře - tardigrada, ve vodě, s barevnými detaily a podivnými tvary těla."
+        "text": "Podívejte se na axolotla, vodního plaza, který se nikdy neliší od svého larválního stádiu!",
+        "image_prompt": "Barevný axolotl plavající v průhledném akváriu, s nejsvětlejšími barvami včetně růžové a žluté, okolní rostliny a osvětlení."
       },
       {
-        "text": "Tardigrady mohou přežít i teploty od -272 do 150 stupňů Celsia.",
-        "image_prompt": "vizuálně dramatický graf znázorňující teplotní rozsah, s medvídky přežívajícími v extrémních podmínkách."
+        "text": "A co takhle okapi? Vypadá jako kříženec mezi žirafou a zebrou!",
+        "image_prompt": "Okapi v přírodním prostředí s hustým lesem na pozadí, jasné pruhy na nohách a dlouhý krk, výrazné oči."
       },
       {
-        "text": "Jak se brání? Odpovídají na stres tím, že se dehydratovali a ztvrdnou.",
-        "image_prompt": "animace tardigrada, jak se proces dehydratace transformuje do tvrdého stavu, se změnami barev a textur."
+        "text": "Narazili jste někdy na bublající rybu, která vypadá jako pohádka?",
+        "image_prompt": "Tajemná bublající ryba plavající v průzračné vodě, obklopená barevnými korály a mořskými rostlinami."
       },
       {
-        "text": "Tito malí hrdinové dokonce přežili ve vakuum a radiaci v kosmu!",
-        "image_prompt": "vizuální zobrazení tardigrada v prostředí kosmu, obklopeného hvězdami a planetami, s dramatickou atmosférou."
+        "text": "Toto je tardigrad, mikroskopické zvíře, které přežije dokonce i ve vesmíru!",
+        "image_prompt": "Záběr pod mikroskopem na tardigrada se jeho pohybujícími se končetinami, výstižně osvětlený."
       },
       {
-        "text": "Představte si, kolik tajemství vesmíru tají další zvířata, která ještě neznáme!",
-        "image_prompt": "mystický pohled na neznámá zvířata ve fantastické krajině, obklopená záhadnými světly a barvami."
+        "text": "Znali jste molocha - obří noční můru s rozpětím křídel až 25 centimetrů?",
+        "image_prompt": "Moloch sedící na větvi v noci, s velkými křídly roztaženými do široka, se zářícími hvězdami v pozadí."
       },
       {
-        "text": "Sledujte nás pro další fascinující fakta z říše zvířat a přírody!",
-        "image_prompt": "grafika se sloganem 'Sledujte nás pro více' s obrázky různých podivných zvířat, jako jsou axolotli a lebky draků."
+        "text": "Dnes už víte, že příroda je nezměrně podivná. Které zvíře vás nejvíce překvapilo?",
+        "image_prompt": "Montáž všech předchozích zvířat v jedné scéně, barevná a živá kompozice, která ukazuje rozmanitost."
       }
     ]
   }
