@@ -1,31 +1,31 @@
 [
   {
-    "title": "Nejpodivnější zvířata, která jste nikdy neviděli!",
-    "hook": "Věděli jste, že existují zvířata, která vypadají jako z jiného světa?",
+    "title": "Záhadné zvířecí schopnosti, které vás šokují!",
+    "hook": "Věděli jste, že některá zvířata mají schopnosti, které překonávají lidskou představivost?",
     "scenes": [
       {
-        "text": "Podívejte se na axolotla, vodního plaza, který se nikdy neliší od svého larválního stádiu!",
-        "image_prompt": "Barevný axolotl plavající v průhledném akváriu, s nejsvětlejšími barvami včetně růžové a žluté, okolní rostliny a osvětlení."
+        "text": "Například, chobotnice dokáže změnit nejen barvu své pokožky, ale i texturu! Jak to dělá?",
+        "image_prompt": "blízký záběr chobotnice, která mění barvu a texturu na pozadí korálového útesu"
       },
       {
-        "text": "A co takhle okapi? Vypadá jako kříženec mezi žirafou a zebrou!",
-        "image_prompt": "Okapi v přírodním prostředí s hustým lesem na pozadí, jasné pruhy na nohách a dlouhý krk, výrazné oči."
+        "text": "Nebo se podívejte na hummingbirds, kteří mohou létat pozpátku! Je to důsledek jejich unikátního uspořádání svalů.",
+        "image_prompt": "hummingbird létající pozpátku v jasné zahradě plné květin"
       },
       {
-        "text": "Narazili jste někdy na bublající rybu, která vypadá jako pohádka?",
-        "image_prompt": "Tajemná bublající ryba plavající v průzračné vodě, obklopená barevnými korály a mořskými rostlinami."
+        "text": "A co teprve delfíni? Ti mají vlastní jazyk! Komunikují pomocí zvuků a dokonce používají jména!",
+        "image_prompt": "delfíni skákající nad vodou s bublinami kolem, v pozadí sluneční svit"
       },
       {
-        "text": "Toto je tardigrad, mikroskopické zvíře, které přežije dokonce i ve vesmíru!",
-        "image_prompt": "Záběr pod mikroskopem na tardigrada se jeho pohybujícími se končetinami, výstižně osvětlený."
+        "text": "A nezapomeňme na golfaře! Některé druhy ptáků dokáží napodobit lidské hlasy, a to dokonale!",
+        "image_prompt": "šedý papoušek s otevřeným zobákem, napodobující zvuky v obývacím pokoji"
       },
       {
-        "text": "Znali jste molocha - obří noční můru s rozpětím křídel až 25 centimetrů?",
-        "image_prompt": "Moloch sedící na větvi v noci, s velkými křídly roztaženými do široka, se zářícími hvězdami v pozadí."
+        "text": "Ale víte, co je ještě šokující? Některé druhy žab dokážou zmrazit své tělo na zimu a pak se vrátit k životu!",
+        "image_prompt": "žába ležící na sněhu s ledovými krystaly ve vzduchu kolem, pozadí zimní krajiny"
       },
       {
-        "text": "Dnes už víte, že příroda je nezměrně podivná. Které zvíře vás nejvíce překvapilo?",
-        "image_prompt": "Montáž všech předchozích zvířat v jedné scéně, barevná a živá kompozice, která ukazuje rozmanitost."
+        "text": "Tyto úžasné schopnosti nám ukazují, jak fascinující a rozmanitý je náš svět zvířat!",
+        "image_prompt": "mix různých zvířat z přírody ve vesele barevném zobrazení s přírodními scenériemi"
       }
     ]
   }
