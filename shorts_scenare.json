@@ -1,31 +1,31 @@
 [
   {
-    "title": "Záhadné zvířecí schopnosti, které vás šokují!",
-    "hook": "Věděli jste, že některá zvířata mají schopnosti, které překonávají lidskou představivost?",
+    "title": "Neuvěřitelná fakta o vesmíru!",
+    "hook": "Věděli jste, že vesmír má tajemství, která vám vezmou dech?",
     "scenes": [
       {
-        "text": "Například, chobotnice dokáže změnit nejen barvu své pokožky, ale i texturu! Jak to dělá?",
-        "image_prompt": "blízký záběr chobotnice, která mění barvu a texturu na pozadí korálového útesu"
+        "text": "Vesmír je tak obrovský, že naša galaxie má biliony hvězd a to ani zdaleka není všechno.",
+        "image_prompt": "Obrovské záběry galaxie s tisíci jasnými hvězdami, některé z nich září jako diamanty na černém pozadí."
       },
       {
-        "text": "Nebo se podívejte na hummingbirds, kteří mohou létat pozpátku! Je to důsledek jejich unikátního uspořádání svalů.",
-        "image_prompt": "hummingbird létající pozpátku v jasné zahradě plné květin"
+        "text": "Existují hvězdy, které jsou tak velké, že by se do našeho Slunce vešly milionkrát!",
+        "image_prompt": "Vizualizace obrovské hvězdy vedle Slunce, diváci vidí velikostní rozdíl, Slunce je malinkaté v porovnání."
       },
       {
-        "text": "A co teprve delfíni? Ti mají vlastní jazyk! Komunikují pomocí zvuků a dokonce používají jména!",
-        "image_prompt": "delfíni skákající nad vodou s bublinami kolem, v pozadí sluneční svit"
+        "text": "A co teprve temná hmota? Tvoří až 27 % celého vesmíru a my o ní víme pramálo.",
+        "image_prompt": "Ilustrace temné hmoty jako tajemné, zahalené objekty v prostoru, kolem nich svítí další galaxie."
       },
       {
-        "text": "A nezapomeňme na golfaře! Některé druhy ptáků dokáží napodobit lidské hlasy, a to dokonale!",
-        "image_prompt": "šedý papoušek s otevřeným zobákem, napodobující zvuky v obývacím pokoji"
+        "text": "Na některých exoplanetách prší sklo! Zní to šíleně, ale je to pravda.",
+        "image_prompt": "Záběr z planety s bouřkovými mraky, ukazující padající sklo jako dešťové kapky v jiném světě."
       },
       {
-        "text": "Ale víte, co je ještě šokující? Některé druhy žab dokážou zmrazit své tělo na zimu a pak se vrátit k životu!",
-        "image_prompt": "žába ležící na sněhu s ledovými krystaly ve vzduchu kolem, pozadí zimní krajiny"
+        "text": "Vědci odhadují, že ve vesmíru by mohlo být více než 2 biliony galaxií.",
+        "image_prompt": "Záběr na mapu vesmíru s označenými galaxiemi, které se rozléhají do nekonečna."
       },
       {
-        "text": "Tyto úžasné schopnosti nám ukazují, jak fascinující a rozmanitý je náš svět zvířat!",
-        "image_prompt": "mix různých zvířat z přírody ve vesele barevném zobrazení s přírodními scenériemi"
+        "text": "A konečně, vesmír stále expanduje rychlostí, která nás všechny překvapuje. Co to vlastně znamená pro nás?",
+        "image_prompt": "Animace expandujícího vesmíru, která ukazuje, jak se galaxie vzdalují od sebe v čase."
       }
     ]
   }
