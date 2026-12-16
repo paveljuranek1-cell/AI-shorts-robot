@@ -1,31 +1,31 @@
 [
   {
-    "title": "Neuvěřitelná fakta o vesmíru!",
-    "hook": "Věděli jste, že vesmír má tajemství, která vám vezmou dech?",
+    "title": "Neuvěřitelné skutečnosti o vesmíru!",
+    "hook": "Víte, že ve vesmíru se nachází více hvězd než je zrnek písku na všech plážích Země?",
     "scenes": [
       {
-        "text": "Vesmír je tak obrovský, že naša galaxie má biliony hvězd a to ani zdaleka není všechno.",
-        "image_prompt": "Obrovské záběry galaxie s tisíci jasnými hvězdami, některé z nich září jako diamanty na černém pozadí."
+        "text": "Naše galaxie, Mléčná dráha, obsahuje kolem 100 miliard hvězd!",
+        "image_prompt": "krásný pohled na Mléčnou dráhu se svítícími hvězdami, zobrazený v noci na čistém obzoru"
       },
       {
-        "text": "Existují hvězdy, které jsou tak velké, že by se do našeho Slunce vešly milionkrát!",
-        "image_prompt": "Vizualizace obrovské hvězdy vedle Slunce, diváci vidí velikostní rozdíl, Slunce je malinkaté v porovnání."
+        "text": "A nejen to! Existuje více než 2 biliony galaxií ve viditelném vesmíru.",
+        "image_prompt": "animovaný pohyb přes rozmanité galaxie s různými tvary a barvami, naplněné hvězdnými objekty"
       },
       {
-        "text": "A co teprve temná hmota? Tvoří až 27 % celého vesmíru a my o ní víme pramálo.",
-        "image_prompt": "Ilustrace temné hmoty jako tajemné, zahalené objekty v prostoru, kolem nich svítí další galaxie."
+        "text": "Pokud byste chtěli spočítat všechny hvězdy, potřebovali byste k tomu 3.000 let!",
+        "image_prompt": "záběr na člověka, jak píše čísla na tabuli, ve kterém se počítají hvězdy, s hloubkovým pohledem do vesmíru v pozadí"
       },
       {
-        "text": "Na některých exoplanetách prší sklo! Zní to šíleně, ale je to pravda.",
-        "image_prompt": "Záběr z planety s bouřkovými mraky, ukazující padající sklo jako dešťové kapky v jiném světě."
+        "text": "V té temnotě byste našli i černé díry, které pohlcují všechno okolo sebe.",
+        "image_prompt": "vizuální znázornění černé díry, jak zužuje prostor kolem sebe a nasává hvězdy"
       },
       {
-        "text": "Vědci odhadují, že ve vesmíru by mohlo být více než 2 biliony galaxií.",
-        "image_prompt": "Záběr na mapu vesmíru s označenými galaxiemi, které se rozléhají do nekonečna."
+        "text": "A věděli jste, že existují planety s podmínkami podobnými Zemi? Například \"Super Země\".",
+        "image_prompt": "ilustrace planet podobných Zemi v různých barevných odlescích ve vzdáleném vesmíru, s označením \"Super Země\""
       },
       {
-        "text": "A konečně, vesmír stále expanduje rychlostí, která nás všechny překvapuje. Co to vlastně znamená pro nás?",
-        "image_prompt": "Animace expandujícího vesmíru, která ukazuje, jak se galaxie vzdalují od sebe v čase."
+        "text": "Ve vesmíru je nekonečno záhad, které stále čekají na odhalení!",
+        "image_prompt": "obraz mystické galaxie obklopené rozzářenými hvězdami a otazníky, které vyjadřují tajemství"
       }
     ]
   }
