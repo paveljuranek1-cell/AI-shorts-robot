@@ -1,31 +1,31 @@
 [
   {
-    "title": "Neuvěřitelné skutečnosti o vesmíru!",
-    "hook": "Víte, že ve vesmíru se nachází více hvězd než je zrnek písku na všech plážích Země?",
+    "title": "Neuvěřitelné tajemství kostry dinosaurů",
+    "hook": "Zjistil jsi, že některé kosti dinosaurů byly zbarvené?",
     "scenes": [
       {
-        "text": "Naše galaxie, Mléčná dráha, obsahuje kolem 100 miliard hvězd!",
-        "image_prompt": "krásný pohled na Mléčnou dráhu se svítícími hvězdami, zobrazený v noci na čistém obzoru"
+        "text": "Představ si, že dinosaury známe jen z kostí. Ale co když ti řeknu, že jejich kosti mohly mít barvu?",
+        "image_prompt": "Dinosaurí kostra na výstavě v muzeu, osvícená barevnými světly, s jasnými akcenty na kostech."
       },
       {
-        "text": "A nejen to! Existuje více než 2 biliony galaxií ve viditelném vesmíru.",
-        "image_prompt": "animovaný pohyb přes rozmanité galaxie s různými tvary a barvami, naplněné hvězdnými objekty"
+        "text": "Paleontologové nedávno objevili, že některé fosilní kosti mají náznaky barviva.",
+        "image_prompt": "Detailní záběr na fosilní kost s mikroskopem a vědeckými nástroji, na kterých jsou vidět vzorky."
       },
       {
-        "text": "Pokud byste chtěli spočítat všechny hvězdy, potřebovali byste k tomu 3.000 let!",
-        "image_prompt": "záběr na člověka, jak píše čísla na tabuli, ve kterém se počítají hvězdy, s hloubkovým pohledem do vesmíru v pozadí"
+        "text": "To nám umožňuje lépe pochopit, jak mohli dinosauři vypadat v reálném životě.",
+        "image_prompt": "Ilustrace živého dinosaura v přírodním prostředí s realistickými barvami a texturami."
       },
       {
-        "text": "V té temnotě byste našli i černé díry, které pohlcují všechno okolo sebe.",
-        "image_prompt": "vizuální znázornění černé díry, jak zužuje prostor kolem sebe a nasává hvězdy"
+        "text": "Například, někteří dinosauři mohli mít jasně červené nebo modré barvy, stejně jako dnešní ptáci.",
+        "image_prompt": "Záběr na skupinu různých dinosaurů s různobarevnými peřím a šupinami v prehistorické krajině."
       },
       {
-        "text": "A věděli jste, že existují planety s podmínkami podobnými Zemi? Například \"Super Země\".",
-        "image_prompt": "ilustrace planet podobných Zemi v různých barevných odlescích ve vzdáleném vesmíru, s označením \"Super Země\""
+        "text": "Barvy jim pravděpodobně pomáhaly při komunikaci nebo námluvách!",
+        "image_prompt": "Dva dinosauři, kteří se vzájemně dívají a gestikulují, s pozadím nádherného východu slunce."
       },
       {
-        "text": "Ve vesmíru je nekonečno záhad, které stále čekají na odhalení!",
-        "image_prompt": "obraz mystické galaxie obklopené rozzářenými hvězdami a otazníky, které vyjadřují tajemství"
+        "text": "Takže, příště až uvidíš dinosaury na plátně, pamatuj si, že to není tak jednoduché, jak to vypadá!",
+        "image_prompt": "Kinematografické zobrazení dinosaurů spolu s moderními názory v živých barvách a efektech."
       }
     ]
   }
