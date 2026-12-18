@@ -1,31 +1,31 @@
 [
   {
-    "title": "Neuvěřitelné tajemství kostry dinosaurů",
-    "hook": "Zjistil jsi, že některé kosti dinosaurů byly zbarvené?",
+    "title": "Neuvěřitelné fakty o vesmíru, které vás překvapí!",
+    "hook": "Věděli jste, že ve vesmíru existuje více hvězd než zrnek písku na Zemi?",
     "scenes": [
       {
-        "text": "Představ si, že dinosaury známe jen z kostí. Ale co když ti řeknu, že jejich kosti mohly mít barvu?",
-        "image_prompt": "Dinosaurí kostra na výstavě v muzeu, osvícená barevnými světly, s jasnými akcenty na kostech."
+        "text": "Dnes se podíváme na fascinující fakta o vesmíru, která vás ohromí!",
+        "image_prompt": "Záběr na oblohu s miliony hvězd, zoomování do galaxie spirálovitého tvaru"
       },
       {
-        "text": "Paleontologové nedávno objevili, že některé fosilní kosti mají náznaky barviva.",
-        "image_prompt": "Detailní záběr na fosilní kost s mikroskopem a vědeckými nástroji, na kterých jsou vidět vzorky."
+        "text": "První šokující fakt: Vesmír se neustále rozpíná. To znamená, že galaxie se od sebe vzdouvají.",
+        "image_prompt": "Animace rozpínání vesmíru, ukazující pohyb galaxií v odstínech modré a fialové"
       },
       {
-        "text": "To nám umožňuje lépe pochopit, jak mohli dinosauři vypadat v reálném životě.",
-        "image_prompt": "Ilustrace živého dinosaura v přírodním prostředí s realistickými barvami a texturami."
+        "text": "A věděli jste, že existuje místo v našem vesmíru, kde čas vlastně plyne pomaleji? Říká se mu Black Hole.",
+        "image_prompt": "Záběr na temnou černou díru s hvězdami kolem, přičemž se časové deformace vizuálně znázorňují"
       },
       {
-        "text": "Například, někteří dinosauři mohli mít jasně červené nebo modré barvy, stejně jako dnešní ptáci.",
-        "image_prompt": "Záběr na skupinu různých dinosaurů s různobarevnými peřím a šupinami v prehistorické krajině."
+        "text": "Třetí překvapení: V některých částech vesmíru prší sklo! Ano, čtete správně.",
+        "image_prompt": "Záběr na planetu s jasným modrým nebem a déšť skleníkových krystalů, které svítí na slunci"
       },
       {
-        "text": "Barvy jim pravděpodobně pomáhaly při komunikaci nebo námluvách!",
-        "image_prompt": "Dva dinosauři, kteří se vzájemně dívají a gestikulují, s pozadím nádherného východu slunce."
+        "text": "A co teprve to, že na některých exoplanetách by mohli žít monstra vysoká až 10 metrů?",
+        "image_prompt": "Konceptuální zobrazení obrovského tvora na cizí planetě, minimalistická krajina a přeživší rostliny"
       },
       {
-        "text": "Takže, příště až uvidíš dinosaury na plátně, pamatuj si, že to není tak jednoduché, jak to vypadá!",
-        "image_prompt": "Kinematografické zobrazení dinosaurů spolu s moderními názory v živých barvách a efektech."
+        "text": "Vesmír je plný tajemství. Bude vám někdy doopravdy jasné, jak moc jsme malí?",
+        "image_prompt": "Záběr na Zemi z vesmíru, s úchvatným pohledem na planetu a hvězdné pozadí, vyvolávající pocit malosti"
       }
     ]
   }
