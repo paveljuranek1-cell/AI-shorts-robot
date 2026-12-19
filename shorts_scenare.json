@@ -1,31 +1,31 @@
 [
   {
-    "title": "Neuvěřitelné fakty o vesmíru, které vás překvapí!",
-    "hook": "Věděli jste, že ve vesmíru existuje více hvězd než zrnek písku na Zemi?",
+    "title": "Záhadný přechod do jiné dimenze!",
+    "hook": "Věděli jste, že existuje místo, kde se setkávají dimenze?",
     "scenes": [
       {
-        "text": "Dnes se podíváme na fascinující fakta o vesmíru, která vás ohromí!",
-        "image_prompt": "Záběr na oblohu s miliony hvězd, zoomování do galaxie spirálovitého tvaru"
+        "text": "Na Zemi existuje místo, které vědci nazývají 'Brána k jinému světu'.",
+        "image_prompt": "dramatic aerial view of a mysterious forest clearing with swirling mists and glowing lights, creating an eerie and enchanting atmosphere"
       },
       {
-        "text": "První šokující fakt: Vesmír se neustále rozpíná. To znamená, že galaxie se od sebe vzdouvají.",
-        "image_prompt": "Animace rozpínání vesmíru, ukazující pohyb galaxií v odstínech modré a fialové"
+        "text": "Toto místo se nachází v oblasti, kde se setkávají magnetické pole.",
+        "image_prompt": "close-up of a scientific diagram showing Earth's magnetic fields with glowing lines and arrows representing energy flow"
       },
       {
-        "text": "A věděli jste, že existuje místo v našem vesmíru, kde čas vlastně plyne pomaleji? Říká se mu Black Hole.",
-        "image_prompt": "Záběr na temnou černou díru s hvězdami kolem, přičemž se časové deformace vizuálně znázorňují"
+        "text": "Lidé, kteří tam byli, uvadili podivné zážitky, jako by čas zpomalil.",
+        "image_prompt": "person standing in the forest looking amazed with their watch showing distorted time, surrounded by floating leaves and light particles"
       },
       {
-        "text": "Třetí překvapení: V některých částech vesmíru prší sklo! Ano, čtete správně.",
-        "image_prompt": "Záběr na planetu s jasným modrým nebem a déšť skleníkových krystalů, které svítí na slunci"
+        "text": "Někteří tvrdí, že měli kontakty s bytostmi z jiných dimenzí.",
+        "image_prompt": "artistic visualization of humanoid figures shimmering in the forest mist, ethereal and ghostly in appearance"
       },
       {
-        "text": "A co teprve to, že na některých exoplanetách by mohli žít monstra vysoká až 10 metrů?",
-        "image_prompt": "Konceptuální zobrazení obrovského tvora na cizí planetě, minimalistická krajina a přeživší rostliny"
+        "text": "Co se tam doopravdy děje? Odpověď stále uniká!",
+        "image_prompt": "dramatic shot of a researcher standing in front of the clearing at night with a flashlight, as shadows and light play around them"
       },
       {
-        "text": "Vesmír je plný tajemství. Bude vám někdy doopravdy jasné, jak moc jsme malí?",
-        "image_prompt": "Záběr na Zemi z vesmíru, s úchvatným pohledem na planetu a hvězdné pozadí, vyvolávající pocit malosti"
+        "text": "Zůstává to záhadou, která nás nutí se ptát: Existují jiné reality?",
+        "image_prompt": "collage of different dimensions including urban, natural, and futuristic landscapes reflecting the concept of multiple realities"
       }
     ]
   }
