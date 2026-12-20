@@ -1,31 +1,31 @@
 [
   {
-    "title": "Záhadný přechod do jiné dimenze!",
-    "hook": "Věděli jste, že existuje místo, kde se setkávají dimenze?",
+    "title": "Neuvěřitelné záhady vesmíru!",
+    "hook": "Co kdybych vám řekl, že ve vesmíru existují věci, které překračují vaši představivost?",
     "scenes": [
       {
-        "text": "Na Zemi existuje místo, které vědci nazývají 'Brána k jinému světu'.",
-        "image_prompt": "dramatic aerial view of a mysterious forest clearing with swirling mists and glowing lights, creating an eerie and enchanting atmosphere"
+        "text": "Začneme s tajemným úkazem, kterému vědci říkají \"temná hmota\". Víte, co to vlastně je?",
+        "image_prompt": "Planeta Země z pohledu vesmíru s temně modrým pozadím, na kterém se objevují hrůzostrašné a tajemně vyhlížející obrysy temné hmoty."
       },
       {
-        "text": "Toto místo se nachází v oblasti, kde se setkávají magnetické pole.",
-        "image_prompt": "close-up of a scientific diagram showing Earth's magnetic fields with glowing lines and arrows representing energy flow"
+        "text": "Tato záhadná hmota tvoří až 27% vesmíru, ale my ji nedokážeme vidět ani detekovat!",
+        "image_prompt": "Záběr na astronomický teleskop upřený na hvězdnou oblohu, z níž vyzařují paprsky světla a záhadné siluety."
       },
       {
-        "text": "Lidé, kteří tam byli, uvadili podivné zážitky, jako by čas zpomalil.",
-        "image_prompt": "person standing in the forest looking amazed with their watch showing distorted time, surrounded by floating leaves and light particles"
+        "text": "Ale to není všechno! Existují i černé díry, které jsou tak silné, že pohlcují světlo.",
+        "image_prompt": "Ilustrace černé díry s spirálou, která nasává hvězdy a světlo, obklopena prstenci jasných hvězd."
       },
       {
-        "text": "Někteří tvrdí, že měli kontakty s bytostmi z jiných dimenzí.",
-        "image_prompt": "artistic visualization of humanoid figures shimmering in the forest mist, ethereal and ghostly in appearance"
+        "text": "Jak byste se cítili, kdybyste se ocitli na okraji černé díry? Co byste viděli?",
+        "image_prompt": "Záběr na imaginární osobu, která se opírá o okraj černé díry, s výrazem údivu a strachu, zatímco okolo ní svítí žhnoucí hvězdy."
       },
       {
-        "text": "Co se tam doopravdy děje? Odpověď stále uniká!",
-        "image_prompt": "dramatic shot of a researcher standing in front of the clearing at night with a flashlight, as shadows and light play around them"
+        "text": "A co třeba tajemné rádio signály z hlubokého vesmíru? Mohou být důkazem existence mimozemského života!",
+        "image_prompt": "Vizualizace rádiosignálů, které procházejí prostorem, se zjevným původem ze vzdálených planet."
       },
       {
-        "text": "Zůstává to záhadou, která nás nutí se ptát: Existují jiné reality?",
-        "image_prompt": "collage of different dimensions including urban, natural, and futuristic landscapes reflecting the concept of multiple realities"
+        "text": "Vesmír skrývá neuvěřitelné záhady a možná i odpovědi, které čekají na to, až je objevíme!",
+        "image_prompt": "Romantická scénická krajina vesmíru s tisíci hvězd, zatímco se objevuje silueta astronauta, který hledí na nekonečno."
       }
     ]
   }
