@@ -1,31 +1,31 @@
 [
   {
-    "title": "Šokující fakta o vesmíru!",
-    "hook": "Věděli jste, že existuje planeta, kde prší sklo?",
+    "title": "Neuvěřitelné tajemství vesmíru!",
+    "hook": "Věděli jste, že ve vesmíru existuje místo, kde čas plyne jinak?",
     "scenes": [
       {
-        "text": "Představte si místo, kde teplota dosahuje až 2800 stupňů Celsia.",
-        "image_prompt": "Luxusní vizuální detail planety exoplanety HD, s šílenou bouří, kapky skla padající na povrch."
+        "text": "Představte si černou díru, místo tak silné, že ani světlo se z ní nedostane.",
+        "image_prompt": "detailní záběr na černou díru s jasnými hvězdami a galaxiemi v pozadí, dramatická atmosféra"
       },
       {
-        "text": "Tato planeta se jmenuje HD 189733b!",
-        "image_prompt": "Zblízka pohled na planetu HD 189733b s modrým a zeleným povrchem, obklopená jasnými hvězdami."
+        "text": "Pokud byste se k ní přiblížili, čas by pro vás zpomaloval.",
+        "image_prompt": "vizuální efekt ukazující zpomalování času, s postavou plující proti proudu času u černé díry"
       },
       {
-        "text": "A to není všechno, ve vesmíru existuje černá díra, která je tak silná, že pohlcuje světlo.",
-        "image_prompt": "Zimní noční obloha, s lesklou černou dírou, kolem které se točí hvězdy a světlo."
+        "text": "Toto úžasné místo se nazývá horizont událostí.",
+        "image_prompt": "záběr na horizont událostí kolem černé díry s vyzařujícími energiemi a efekty deformace prostoru"
       },
       {
-        "text": "Tato černá díra je 21 miliardkrát hmotnější než naše Slunce!",
-        "image_prompt": "Ilustrace masivní černé díry s efektem gravitačního zakřivení kolem, s velkým Sluncem v pozadí."
+        "text": "Protože jakmile je tam jednou, už neexistuje cesta zpět.",
+        "image_prompt": "ilustrace astronauta na okraji horizontu událostí, pohled na únikové cesty, které se zavírají"
       },
       {
-        "text": "Vědci stále objevují nové exoplanety každý den!",
-        "image_prompt": "Animace objevu exoplanety s vizuálním efektem zoomování na galaxii plnou planet."
+        "text": "Vědci stále  hledají odpovědi, jak by tato podivná místa mohla ovlivnit náš čas.",
+        "image_prompt": "vědec v laboratoři, s diagramy černých děr a časových teorií na tabuli"
       },
       {
-        "text": "V příštích letech bychom mohli najít život na jiných planetách.",
-        "image_prompt": "Dojemný obraz alienní krajiny s modrým nebem a neznámými tvory, kteří obývají planetu."
+        "text": "Co byste dělali, kdybyste stáli na okraji černé díry?",
+        "image_prompt": "animace, ve které se divák dívá z pohledu astronauta na úžasnou, děsivou krásu přitažlivosti černé díry"
       }
     ]
   }
