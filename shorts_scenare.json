@@ -1,31 +1,31 @@
 [
   {
-    "title": "Neuvěřitelné tajemství vesmíru!",
-    "hook": "Věděli jste, že ve vesmíru existuje místo, kde čas plyne jinak?",
+    "title": "8 úžasných faktů o vesmíru, které vás šokují!",
+    "hook": "Věděli jste, že ve vesmíru je více hvězd než zrnek písku na Zemi?",
     "scenes": [
       {
-        "text": "Představte si černou díru, místo tak silné, že ani světlo se z ní nedostane.",
-        "image_prompt": "detailní záběr na černou díru s jasnými hvězdami a galaxiemi v pozadí, dramatická atmosféra"
+        "text": "Vesmír je ohromný a plný tajemství. Podívejme se na některé šokující fakta!",
+        "image_prompt": "úchvatný pohled na galaxie s hvězdami a barevnými mlhovinami, animace s rychlým přiblížením na galaxií"
       },
       {
-        "text": "Pokud byste se k ní přiblížili, čas by pro vás zpomaloval.",
-        "image_prompt": "vizuální efekt ukazující zpomalování času, s postavou plující proti proudu času u černé díry"
+        "text": "Fakt číslo jedna: Ve vesmíru je více hvězd než zrnek písku na všech plážích na Zemi!",
+        "image_prompt": "krásný záběr na pláž s mnoha zrny písku a nad ní se rozprostírá noční obloha plná hvězd"
       },
       {
-        "text": "Toto úžasné místo se nazývá horizont událostí.",
-        "image_prompt": "záběr na horizont událostí kolem černé díry s vyzařujícími energiemi a efekty deformace prostoru"
+        "text": "Fakt číslo dvě: Největší známá hvězda, UY Scuti, je tak velká, že by se do ní vešla celá naše Sluneční soustava!",
+        "image_prompt": "ilustrace UY Scuti a Sluneční soustavy vedle sebe pro srovnání, vizuálně dramatické"
       },
       {
-        "text": "Protože jakmile je tam jednou, už neexistuje cesta zpět.",
-        "image_prompt": "ilustrace astronauta na okraji horizontu událostí, pohled na únikové cesty, které se zavírají"
+        "text": "Fakt číslo tři: Existují místa ve vesmíru, kde čas plyne pomaleji, a to díky gravitaci. To je známé jako gravitační dilatace!",
+        "image_prompt": "animace, která ukazuje dilataci času, sluneční soustava vs. černá díra, s viditelnými hodinami a efektem zpomalení"
       },
       {
-        "text": "Vědci stále  hledají odpovědi, jak by tato podivná místa mohla ovlivnit náš čas.",
-        "image_prompt": "vědec v laboratoři, s diagramy černých děr a časových teorií na tabuli"
+        "text": "Fakt číslo čtyři: Kdyby byl váš domov na planetě Saturn, vypadali byste nahoře na obrovské prsteny!",
+        "image_prompt": "pohled z povrchu Saturnu na jeho prstence, realistické zpracování s lidskou siluetou v popředí"
       },
       {
-        "text": "Co byste dělali, kdybyste stáli na okraji černé díry?",
-        "image_prompt": "animace, ve které se divák dívá z pohledu astronauta na úžasnou, děsivou krásu přitažlivosti černé díry"
+        "text": "Fakt číslo pět: Existuje teorie, že jsme jen jedním z neomezených vesmírů v multiversu. Co kdybychom nebyli sami?",
+        "image_prompt": "abstraktní zobrazení multiversa s různými vesmíry a portály, mystický a fascinující vzhled"
       }
     ]
   }
