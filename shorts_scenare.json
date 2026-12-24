@@ -1,31 +1,31 @@
 [
   {
-    "title": "8 úžasných faktů o vesmíru, které vás šokují!",
-    "hook": "Věděli jste, že ve vesmíru je více hvězd než zrnek písku na Zemi?",
+    "title": "Neuvěřitelná fakta o zvířatech!",
+    "hook": "Věděli jste, že existují zvířata, která mohou přežít v extrémních podmínkách?",
     "scenes": [
       {
-        "text": "Vesmír je ohromný a plný tajemství. Podívejme se na některé šokující fakta!",
-        "image_prompt": "úchvatný pohled na galaxie s hvězdami a barevnými mlhovinami, animace s rychlým přiblížením na galaxií"
+        "text": "Začneme s nejodolnějším tvorem na Zemi – tardigradem!",
+        "image_prompt": "zoom na malého tardigrada v mikroskopu, živé barvy, detailní struktury jeho těla"
       },
       {
-        "text": "Fakt číslo jedna: Ve vesmíru je více hvězd než zrnek písku na všech plážích na Zemi!",
-        "image_prompt": "krásný záběr na pláž s mnoha zrny písku a nad ní se rozprostírá noční obloha plná hvězd"
+        "text": "Tito malí živočichové dokážou přežít extrémní teploty, tlak a dokonce i vakuum vesmíru!",
+        "image_prompt": "ilustrace tardigrada ve vesmíru, obklopeného hvězdami, v pozadí Země"
       },
       {
-        "text": "Fakt číslo dvě: Největší známá hvězda, UY Scuti, je tak velká, že by se do ní vešla celá naše Sluneční soustava!",
-        "image_prompt": "ilustrace UY Scuti a Sluneční soustavy vedle sebe pro srovnání, vizuálně dramatické"
+        "text": "Dalším fascinujícím tvorem je axolotl – dokáže regenerovat ztracené končetiny!",
+        "image_prompt": "detail axolotla v akváriu, barevná ryba plavající kolem, jasné vody"
       },
       {
-        "text": "Fakt číslo tři: Existují místa ve vesmíru, kde čas plyne pomaleji, a to díky gravitaci. To je známé jako gravitační dilatace!",
-        "image_prompt": "animace, která ukazuje dilataci času, sluneční soustava vs. černá díra, s viditelnými hodinami a efektem zpomalení"
+        "text": "A co teprve tygr? Jeho pruhy jsou jedinečné jako otisky prstů!",
+        "image_prompt": "divoký tygr při skoku v hustém lese, nádherné pruhy na jeho srsti"
       },
       {
-        "text": "Fakt číslo čtyři: Kdyby byl váš domov na planetě Saturn, vypadali byste nahoře na obrovské prsteny!",
-        "image_prompt": "pohled z povrchu Saturnu na jeho prstence, realistické zpracování s lidskou siluetou v popředí"
+        "text": "Největší migrace na Zemi probíhá každý rok – napoleonská krabí migrace!",
+        "image_prompt": "miliony krabů masově migrujících přes pláž, dramatická krajina a modré moře"
       },
       {
-        "text": "Fakt číslo pět: Existuje teorie, že jsme jen jedním z neomezených vesmírů v multiversu. Co kdybychom nebyli sami?",
-        "image_prompt": "abstraktní zobrazení multiversa s různými vesmíry a portály, mystický a fascinující vzhled"
+        "text": "A nakonec – sloni jsou si navzájem blízcí, a to i po smrti. Navštěvují ostatky svých blízkých.",
+        "image_prompt": "sloni na savaně, jeden slon se blíží k ostatkům jiného, emocionální atmosféra, slunce zapadá"
       }
     ]
   }
