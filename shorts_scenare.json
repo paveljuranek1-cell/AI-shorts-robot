@@ -1,31 +1,31 @@
 [
   {
-    "title": "Neuvěřitelná fakta o zvířatech!",
-    "hook": "Věděli jste, že existují zvířata, která mohou přežít v extrémních podmínkách?",
+    "title": "Neuvěřitelné tajemství vesmíru!",
+    "hook": "Znáte tajemství, které změní váš pohled na vesmír?",
     "scenes": [
       {
-        "text": "Začneme s nejodolnějším tvorem na Zemi – tardigradem!",
-        "image_prompt": "zoom na malého tardigrada v mikroskopu, živé barvy, detailní struktury jeho těla"
+        "text": "Záhadná černá díra je blíž, než si myslíte.",
+        "image_prompt": "Pohled na temnou, děsivou černou díru v hlubokém vesmíru, obklopenou jasnými hvězdami."
       },
       {
-        "text": "Tito malí živočichové dokážou přežít extrémní teploty, tlak a dokonce i vakuum vesmíru!",
-        "image_prompt": "ilustrace tardigrada ve vesmíru, obklopeného hvězdami, v pozadí Země"
+        "text": "Některé černé díry dokonce vysílají hladiny radiace!",
+        "image_prompt": "Grafický znázorňující černou díru s zářícím halo radiace a energetickými výbuchy."
       },
       {
-        "text": "Dalším fascinujícím tvorem je axolotl – dokáže regenerovat ztracené končetiny!",
-        "image_prompt": "detail axolotla v akváriu, barevná ryba plavající kolem, jasné vody"
+        "text": "Ale co kdybych vám řekl, že můžeme černé díry vidět díky speciálním teleskopům?",
+        "image_prompt": "Učenci u teleskopu nazírajícího na noční oblohu, s holografickými obrazci černých děr."
       },
       {
-        "text": "A co teprve tygr? Jeho pruhy jsou jedinečné jako otisky prstů!",
-        "image_prompt": "divoký tygr při skoku v hustém lese, nádherné pruhy na jeho srsti"
+        "text": "Teleskop Event Horizon doslova „fotil“ černou díru poprvé v historii.",
+        "image_prompt": "Animace digitálního záznamu s obrázkem černé díry, jak se objeví na obrazovce."
       },
       {
-        "text": "Největší migrace na Zemi probíhá každý rok – napoleonská krabí migrace!",
-        "image_prompt": "miliony krabů masově migrujících přes pláž, dramatická krajina a modré moře"
+        "text": "Toto nám pomáhá lépe chápat gravitaci a prostor kolem nás.",
+        "image_prompt": "Nakreslená mapa vesmíru s černými dírami, planetami a gravitačními vlnami."
       },
       {
-        "text": "A nakonec – sloni jsou si navzájem blízcí, a to i po smrti. Navštěvují ostatky svých blízkých.",
-        "image_prompt": "sloni na savaně, jeden slon se blíží k ostatkům jiného, emocionální atmosféra, slunce zapadá"
+        "text": "Co byste si mysleli o možnostech cestování časem skrze černé díry?",
+        "image_prompt": "Hrdina, stojící u černé díry a uvažující o možnosti projít do jiné dimenze."
       }
     ]
   }
