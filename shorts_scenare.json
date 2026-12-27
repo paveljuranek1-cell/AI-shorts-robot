@@ -1,31 +1,31 @@
 [
   {
-    "title": "10 šokujících faktů o vesmíru, které vás ohromí!",
-    "hook": "Věděli jste, že ve vesmíru se každou sekundu stane něco neuvěřitelného?",
+    "title": "5 šokujících faktů o vesmíru, které vás ohromí!",
+    "hook": "Věděli jste, že ve vesmíru je víc hvězd než zrnek písku na všech plážích Země?",
     "scenes": [
       {
-        "text": "Vesmír je tak obrovský, že většina jeho hmoty je neviditelná.",
-        "image_prompt": "Obrázek temného vesmíru se zářícími hvězdami a siluetou galaxie, s grafickým znázorněním tmavé hmoty."
+        "text": "Začněme tímto ohromujícím faktem: ve vesmíru je více než 200 miliard galaxií!",
+        "image_prompt": "Dalekohled zaměřený na noční oblohu, s viditelnými galaxiemi a hvězdami, fascinující panorama vesmíru."
       },
       {
-        "text": "Každou minutu se rodí milion nových hvězd.",
-        "image_prompt": "Záznam z pohledu vzdálené galaxie, kde se formují hvězdy, s barevnými mraky plynu a jasnými záblesky."
+        "text": "A víte, že každé slunce, které vidíte, je v průměru 93 milionů mil daleko?",
+        "image_prompt": "Zlaté slunce na modré obloze, s pískovými plážemi v popředí, symbolizující vzdálenost a ohromnost vesmíru."
       },
       {
-        "text": "Vesmír se neustále rozpíná rychlostí 70 km/s na megaparsek!",
-        "image_prompt": "Animace znázorňující rozpínající se vesmír, s ilustracemi galaxie a pohybujících se hvězd."
+        "text": "Ve vesmíru je tma, která je úplně tichá. Žádný zvuk zde neuslyšíte.",
+        "image_prompt": "Neutronová hvězda se záblesky světla na pozadí, temný prostor kolem ní, znázorňující ticho vesmíru."
       },
       {
-        "text": "Na Marsu svítí slunce na modrou oblohu a žije tam prachový vítr.",
-        "image_prompt": "Pohled na marťanskou krajinu s modrou oblohou, červeným povrchem a rychle se pohybujícími pískovými bouřemi."
+        "text": "Na Marsu je v současnosti více než 300 tisíc roverských snímků! Jaké tajemství skrývá?",
+        "image_prompt": "Rover na Marsu, snímající červenou pustinu s vysokými horami v pozadí, záběry z povrchu Marsu."
       },
       {
-        "text": "Na Jupiteru prší diamanty! Ano, opravdu!",
-        "image_prompt": "Barevná ilustrace Jupiteru s jasným pásmovým vzorem a záblesky, které znázorňují padající diamanty."
+        "text": "A nakonec: pokud byste mohli cestovat rychlostí světla, obešli byste Zemi 7,5krát za sekundu!",
+        "image_prompt": "Animace zeměkoule s rychlostí světla, oblaka z energetického záblesku obklopující zemi, symbolizující rychlost."
       },
       {
-        "text": "A nakonec - jsou planety, kde byste vážně nemohli žít.",
-        "image_prompt": "Kombinace různých extrémních planet, jako je obří Jupiter s bouřemi a superhorké exoplanety v jasných barvách."
+        "text": "Vesmír má mnohé záhady, ale jediné, co je jasné, je, že je plný překvapení!",
+        "image_prompt": "Kosmická krajina s hvězdami a mlhovinami, barevné a surrealistické zobrazení, které evokuje pocit úžasu."
       }
     ]
   }
