@@ -1,31 +1,31 @@
 [
   {
-    "title": "5 šokujících faktů o vesmíru, které vás ohromí!",
-    "hook": "Věděli jste, že ve vesmíru je víc hvězd než zrnek písku na všech plážích Země?",
+    "title": "Neuvěřitelná fakta o vesmíru, které vás šokují!",
+    "hook": "Víte, že ve vesmíru může být více hvězd než zrnek písku na Zemi?",
     "scenes": [
       {
-        "text": "Začněme tímto ohromujícím faktem: ve vesmíru je více než 200 miliard galaxií!",
-        "image_prompt": "Dalekohled zaměřený na noční oblohu, s viditelnými galaxiemi a hvězdami, fascinující panorama vesmíru."
+        "text": "Vesmír je tak rozsáhlý, že si to mnozí z nás nedokážou ani představit.",
+        "image_prompt": "Široký záběr na noční oblohu posetou tisíci hvězd, s galaxií v pozadí a blikajícími světly."
       },
       {
-        "text": "A víte, že každé slunce, které vidíte, je v průměru 93 milionů mil daleko?",
-        "image_prompt": "Zlaté slunce na modré obloze, s pískovými plážemi v popředí, symbolizující vzdálenost a ohromnost vesmíru."
+        "text": "Existuje odhad, že je více než 2 biliony galaxií, každá s vlastními hvězdami!",
+        "image_prompt": "Animovaný graf ukazující růst počtu galaxií, s blikajícími body reprezentujícími hvězdy."
       },
       {
-        "text": "Ve vesmíru je tma, která je úplně tichá. Žádný zvuk zde neuslyšíte.",
-        "image_prompt": "Neutronová hvězda se záblesky světla na pozadí, temný prostor kolem ní, znázorňující ticho vesmíru."
+        "text": "Že byste mohli všechna zrnka písku na všech plážích světa přezdívat hvězdám v našem vesmíru?",
+        "image_prompt": "Pohled na pláž s milióny zrn písku a nad ní se vznášející hvězdné nebe."
       },
       {
-        "text": "Na Marsu je v současnosti více než 300 tisíc roverských snímků! Jaké tajemství skrývá?",
-        "image_prompt": "Rover na Marsu, snímající červenou pustinu s vysokými horami v pozadí, záběry z povrchu Marsu."
+        "text": "Teplota na některých místech vesmíru dosahuje absolutní nuly, což je -273,15 °C!",
+        "image_prompt": "Záběr na zamrzlý planetární povrch s dramatickým pojetím a teplotními ukazateli."
       },
       {
-        "text": "A nakonec: pokud byste mohli cestovat rychlostí světla, obešli byste Zemi 7,5krát za sekundu!",
-        "image_prompt": "Animace zeměkoule s rychlostí světla, oblaka z energetického záblesku obklopující zemi, symbolizující rychlost."
+        "text": "A co je nejzajímavější? Vesmír se stále rozpíná a nikdo neví, co je na jeho okraji!",
+        "image_prompt": "Animace vesmíru se rozšiřujícího s vizuálními efekty a tajemnými krajiny na obzoru."
       },
       {
-        "text": "Vesmír má mnohé záhady, ale jediné, co je jasné, je, že je plný překvapení!",
-        "image_prompt": "Kosmická krajina s hvězdami a mlhovinami, barevné a surrealistické zobrazení, které evokuje pocit úžasu."
+        "text": "Až příště pohlédnete na hvězdy, vzpomeňte si, jaké jsou neuvěřitelné možnosti vesmíru.",
+        "image_prompt": "Pohled na člověka sedícího na kopci s dalekohledem, zírajícího na hvězdy, s úchvatným večerním nebeským pozadím."
       }
     ]
   }
