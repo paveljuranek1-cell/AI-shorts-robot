@@ -1,31 +1,31 @@
 [
   {
-    "title": "Neuvěřitelná fakta o vesmíru, které vás šokují!",
-    "hook": "Víte, že ve vesmíru může být více hvězd než zrnek písku na Zemi?",
+    "title": "Neuvěřitelné tajemství vesmíru",
+    "hook": "Znáte tajemství, které změní váš pohled na vesmír?",
     "scenes": [
       {
-        "text": "Vesmír je tak rozsáhlý, že si to mnozí z nás nedokážou ani představit.",
-        "image_prompt": "Široký záběr na noční oblohu posetou tisíci hvězd, s galaxií v pozadí a blikajícími světly."
+        "text": "Věděli jste, že většina vesmíru je tvořena temnou hmotou a temnou energií?",
+        "image_prompt": "noční obloha plná hvězd, s neonovými nápisy 'Temná hmota' a 'Temná energie', které vyzařují svítící barvy"
       },
       {
-        "text": "Existuje odhad, že je více než 2 biliony galaxií, každá s vlastními hvězdami!",
-        "image_prompt": "Animovaný graf ukazující růst počtu galaxií, s blikajícími body reprezentujícími hvězdy."
+        "text": "Tato tajemná hmota a energie tvoří přes 95% vesmíru, přičemž my známe jen zlomek!",
+        "image_prompt": "animace znázorňující vesmír s kyslíkovými bublinami, které ukazují malou část viditelného vesmíru a většinu tmavých oblastí"
       },
       {
-        "text": "Že byste mohli všechna zrnka písku na všech plážích světa přezdívat hvězdám v našem vesmíru?",
-        "image_prompt": "Pohled na pláž s milióny zrn písku a nad ní se vznášející hvězdné nebe."
+        "text": "Ale co je to vlastně temná hmota?",
+        "image_prompt": "obrázek zkoumání v laboratoři, vědci s mikroskopy a datovými grafikami, snaží se odhalit tajemství temné hmoty"
       },
       {
-        "text": "Teplota na některých místech vesmíru dosahuje absolutní nuly, což je -273,15 °C!",
-        "image_prompt": "Záběr na zamrzlý planetární povrch s dramatickým pojetím a teplotními ukazateli."
+        "text": "Sice ji nedokážeme vidět, ale její gravitační vliv na galaxie je jasný!",
+        "image_prompt": "vizuální grafická ukázka galaxií s navzájem propojenými gravitačními silami, s temnými místy okolo"
       },
       {
-        "text": "A co je nejzajímavější? Vesmír se stále rozpíná a nikdo neví, co je na jeho okraji!",
-        "image_prompt": "Animace vesmíru se rozšiřujícího s vizuálními efekty a tajemnými krajiny na obzoru."
+        "text": "A víte, že existují teorie, které říkají, že temná hmota by mohla být zcela jiná forma života?",
+        "image_prompt": "fantastická ilustrace tvarovaného života v temné hmotě, s netradičními tvary a barvami"
       },
       {
-        "text": "Až příště pohlédnete na hvězdy, vzpomeňte si, jaké jsou neuvěřitelné možnosti vesmíru.",
-        "image_prompt": "Pohled na člověka sedícího na kopci s dalekohledem, zírajícího na hvězdy, s úchvatným večerním nebeským pozadím."
+        "text": "Tak co si myslíte? Můžeme jednou odhalit všechna tajemství vesmíru?",
+        "image_prompt": "pohled na dalekohled směrem k noční obloze, s hvězdami a barevnými mlhovinami, a otázka 'Co se skrývá za touto hranicí?'"
       }
     ]
   }
