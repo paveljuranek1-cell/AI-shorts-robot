@@ -1,31 +1,31 @@
 [
   {
-    "title": "Neuvěřitelné tajemství vesmíru",
-    "hook": "Znáte tajemství, které změní váš pohled na vesmír?",
+    "title": "Neuvěřitelné záhady vesmíru!",
+    "hook": "Věděli jste, že ve vesmíru je víc černých děr než hvězd?",
     "scenes": [
       {
-        "text": "Věděli jste, že většina vesmíru je tvořena temnou hmotou a temnou energií?",
-        "image_prompt": "noční obloha plná hvězd, s neonovými nápisy 'Temná hmota' a 'Temná energie', které vyzařují svítící barvy"
+        "text": "Černé díry jsou jedny z nejzáhadnějších objektů ve vesmíru.",
+        "image_prompt": "Temná, tajemná černá díra s barevnými spirálami kolem, které znázorňují gravitační vlny."
       },
       {
-        "text": "Tato tajemná hmota a energie tvoří přes 95% vesmíru, přičemž my známe jen zlomek!",
-        "image_prompt": "animace znázorňující vesmír s kyslíkovými bublinami, které ukazují malou část viditelného vesmíru a většinu tmavých oblastí"
+        "text": "Naučili jsme se, že naše Mléčná dráha má miliardy hvězd.",
+        "image_prompt": "Pohled na Mléčnou dráhu na noční obloze, hvězdy jasně zářící nad temnou krajinou."
       },
       {
-        "text": "Ale co je to vlastně temná hmota?",
-        "image_prompt": "obrázek zkoumání v laboratoři, vědci s mikroskopy a datovými grafikami, snaží se odhalit tajemství temné hmoty"
+        "text": "Ale odhadem existuje více než dvakrát tolik černých děr!",
+        "image_prompt": "Animace, jak se černé díry tvoří z hvězd, které vybuchují jako supernovy."
       },
       {
-        "text": "Sice ji nedokážeme vidět, ale její gravitační vliv na galaxie je jasný!",
-        "image_prompt": "vizuální grafická ukázka galaxií s navzájem propojenými gravitačními silami, s temnými místy okolo"
+        "text": "Tyto černé díry pohlcují vše kolem sebe, dokonce i světlo.",
+        "image_prompt": "Vizualizace černé díry pohlcující světlo a materiál, s viditelnými spirálami a efektem gravitačního čočky."
       },
       {
-        "text": "A víte, že existují teorie, které říkají, že temná hmota by mohla být zcela jiná forma života?",
-        "image_prompt": "fantastická ilustrace tvarovaného života v temné hmotě, s netradičními tvary a barvami"
+        "text": "Některé jsou v naší blízkosti, v galaxii Andromeda.",
+        "image_prompt": "Zobrazení galaxie Andromeda s označenými černými dírami na její hranici."
       },
       {
-        "text": "Tak co si myslíte? Můžeme jednou odhalit všechna tajemství vesmíru?",
-        "image_prompt": "pohled na dalekohled směrem k noční obloze, s hvězdami a barevnými mlhovinami, a otázka 'Co se skrývá za touto hranicí?'"
+        "text": "Ale co se děje uvnitř? To zůstává tajemstvím!",
+        "image_prompt": "Ilustrace vnitřku černé díry s neznámými objekty a energií, ponechávající diváka v úžasu."
       }
     ]
   }
