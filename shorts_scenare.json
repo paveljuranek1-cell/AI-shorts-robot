@@ -1,31 +1,31 @@
 [
   {
-    "title": "Neuvěřitelné záhady vesmíru!",
-    "hook": "Věděli jste, že ve vesmíru je víc černých děr než hvězd?",
+    "title": "Záhadné zvířecí schopnosti, které vás ohromí!",
+    "hook": "Věděli jste, že octomilka může žít bez hlavy až 9 dní?",
     "scenes": [
       {
-        "text": "Černé díry jsou jedny z nejzáhadnějších objektů ve vesmíru.",
-        "image_prompt": "Temná, tajemná černá díra s barevnými spirálami kolem, které znázorňují gravitační vlny."
+        "text": "Octomilky jsou malá, ale jejich schopnosti jsou neuvěřitelné!",
+        "image_prompt": "Zblízka záběr na octomilku sedící na ovoci s dramatickým osvětlením."
       },
       {
-        "text": "Naučili jsme se, že naše Mléčná dráha má miliardy hvězd.",
-        "image_prompt": "Pohled na Mléčnou dráhu na noční obloze, hvězdy jasně zářící nad temnou krajinou."
+        "text": "Toto zvíře může bouchnout rychlostí až 100 km/h – slyšeli jste o tryskáči?",
+        "image_prompt": "Záběr na tryskáče v akci, jak skáčou nad vodou s úžasným efektem pohybu."
       },
       {
-        "text": "Ale odhadem existuje více než dvakrát tolik černých děr!",
-        "image_prompt": "Animace, jak se černé díry tvoří z hvězd, které vybuchují jako supernovy."
+        "text": "A co takhle chobotnice? Dokáže se schovat na pravé místo díky své barvě!",
+        "image_prompt": "Chobotnice měnící barvy a texturu kamene, efektivně maskující se v moři."
       },
       {
-        "text": "Tyto černé díry pohlcují vše kolem sebe, dokonce i světlo.",
-        "image_prompt": "Vizualizace černé díry pohlcující světlo a materiál, s viditelnými spirálami a efektem gravitačního čočky."
+        "text": "Nezapomeňme na mravence! Ti dokážou zvednout 50x svou váhu!",
+        "image_prompt": "Mravenec nese list, záběr na náročnou cestu s dramatickým pozadím přírody."
       },
       {
-        "text": "Některé jsou v naší blízkosti, v galaxii Andromeda.",
-        "image_prompt": "Zobrazení galaxie Andromeda s označenými černými dírami na její hranici."
+        "text": "A co je nejvíc fascinující? Šimpanzi používají nástroje jako lidé!",
+        "image_prompt": "Šimpanz sedící na větvi s kusem kamene, připravený rozbít oříšek."
       },
       {
-        "text": "Ale co se děje uvnitř? To zůstává tajemstvím!",
-        "image_prompt": "Ilustrace vnitřku černé díry s neznámými objekty a energií, ponechávající diváka v úžasu."
+        "text": "Svět zvířat je plný skvělých tajemství. Které vás překvapilo nejvíc?",
+        "image_prompt": "Různá zvířata ve svém přirozeném prostředí, s různými vzory a barvami, přitahující pohled diváka."
       }
     ]
   }
