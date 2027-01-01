@@ -1,31 +1,31 @@
 [
   {
-    "title": "Záhadné zvířecí schopnosti, které vás ohromí!",
-    "hook": "Věděli jste, že octomilka může žít bez hlavy až 9 dní?",
+    "title": "Neuvěřitelné záhady vesmíru!",
+    "hook": "Věděli jste, že ve vesmíru je více hvězd než zrnek písku na všech plážích na Zemi?",
     "scenes": [
       {
-        "text": "Octomilky jsou malá, ale jejich schopnosti jsou neuvěřitelné!",
-        "image_prompt": "Zblízka záběr na octomilku sedící na ovoci s dramatickým osvětlením."
+        "text": "Proč je vesmír tak fascinující? Je plný tajemství, která ještě nebyla odhalena.",
+        "image_prompt": "Černá prázdnota vesmíru se tisíce hvězd, zářících v různých barvách, amefírová galaxie v pozadí."
       },
       {
-        "text": "Toto zvíře může bouchnout rychlostí až 100 km/h – slyšeli jste o tryskáči?",
-        "image_prompt": "Záběr na tryskáče v akci, jak skáčou nad vodou s úžasným efektem pohybu."
+        "text": "Například, víte, co je to černá díra?",
+        "image_prompt": "Mohutná černá díra, která pohlcuje světlo, s okolními hvězdami a prachovými obláčky."
       },
       {
-        "text": "A co takhle chobotnice? Dokáže se schovat na pravé místo díky své barvě!",
-        "image_prompt": "Chobotnice měnící barvy a texturu kamene, efektivně maskující se v moři."
+        "text": "Znáte tajemství, proč černé díry mají tak silnou gravitaci?",
+        "image_prompt": "Animace znázorňující, jak černá díra vdechuje vše, co se k ní přiblíží, s dynamickým efektem."
       },
       {
-        "text": "Nezapomeňme na mravence! Ti dokážou zvednout 50x svou váhu!",
-        "image_prompt": "Mravenec nese list, záběr na náročnou cestu s dramatickým pozadím přírody."
+        "text": "A co exoplanety? Vědci jich objevili tisíce, které by mohly být obyvatelné!",
+        "image_prompt": "Vesmírná scenérie, kde je vidět exoplaneta s oceány a horami, osvětlena slunečními paprsky."
       },
       {
-        "text": "A co je nejvíc fascinující? Šimpanzi používají nástroje jako lidé!",
-        "image_prompt": "Šimpanz sedící na větvi s kusem kamene, připravený rozbít oříšek."
+        "text": "Ale ještě úžasnější je, že některé z těchto planet by mohly mít své vlastní formy života.",
+        "image_prompt": "Fantastická pokřivená krajina s podivnými rostlinami a neobvyklými bytostmi."
       },
       {
-        "text": "Svět zvířat je plný skvělých tajemství. Které vás překvapilo nejvíc?",
-        "image_prompt": "Různá zvířata ve svém přirozeném prostředí, s různými vzory a barvami, přitahující pohled diváka."
+        "text": "Vesmír skrývá mnohem více než si dokážeme představit. Co ještě objevíme?",
+        "image_prompt": "Obrázek astronoma, který sedí na vrcholu hory a pozoruje hvězdy dalekohledem s úžasným nočním nebem."
       }
     ]
   }
