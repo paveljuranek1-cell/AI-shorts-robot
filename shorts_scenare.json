@@ -1,31 +1,31 @@
 [
   {
-    "title": "Neuvěřitelné záhady vesmíru!",
-    "hook": "Věděli jste, že ve vesmíru je více hvězd než zrnek písku na všech plážích na Zemi?",
+    "title": "Nejpodivnější zvířata na planetě!",
+    "hook": "Věděli jste, že existují zvířata, která vypadají jako z jiného světa?",
     "scenes": [
       {
-        "text": "Proč je vesmír tak fascinující? Je plný tajemství, která ještě nebyla odhalena.",
-        "image_prompt": "Černá prázdnota vesmíru se tisíce hvězd, zářících v různých barvách, amefírová galaxie v pozadí."
+        "text": "Začneme s axolotlem, kouzelným vodním tvorem, který dokáže regenerovat části svého těla!",
+        "image_prompt": "barevný axolotl plavající v průzračné vodě, obklopený zelenými řasami a vodními rostlinami"
       },
       {
-        "text": "Například, víte, co je to černá díra?",
-        "image_prompt": "Mohutná černá díra, která pohlcuje světlo, s okolními hvězdami a prachovými obláčky."
+        "text": "Co říkáte na kolibříky? Jsou to nejmenší ptáci na světě a dokážou létat pozpátku!",
+        "image_prompt": "kolibřík kroužící kolem barevné květiny, detaily jeho lesklého peří a rozmazané pozadí květů"
       },
       {
-        "text": "Znáte tajemství, proč černé díry mají tak silnou gravitaci?",
-        "image_prompt": "Animace znázorňující, jak černá díra vdechuje vše, co se k ní přiblíží, s dynamickým efektem."
+        "text": "Znáte kocka z Nového Zélandu? Dokáže zmizet pod vodou a dýchat přes svůj zádový otvor!",
+        "image_prompt": "kocka plavající pod hladinou vody, její zádový otvor na povrchu, obklopená bublinkami"
       },
       {
-        "text": "A co exoplanety? Vědci jich objevili tisíce, které by mohly být obyvatelné!",
-        "image_prompt": "Vesmírná scenérie, kde je vidět exoplaneta s oceány a horami, osvětlena slunečními paprsky."
+        "text": "Pak máme okapi, které vypadá jako zkříženec mezi zebrou a žirafou. Je ve skutečnosti příbuzné žiraf!",
+        "image_prompt": "okapi stojící v deštném pralese, s zebrovitými pruhy na nohách a majestátními listy kolem"
       },
       {
-        "text": "Ale ještě úžasnější je, že některé z těchto planet by mohly mít své vlastní formy života.",
-        "image_prompt": "Fantastická pokřivená krajina s podivnými rostlinami a neobvyklými bytostmi."
+        "text": "A co takhle axolotl? Je to vodní obyvatel, který dokáže regenerovat ztracené končetiny!",
+        "image_prompt": "axolotl se různými barvami, který plave mezi kameny a rostlinami na dně jezírka"
       },
       {
-        "text": "Vesmír skrývá mnohem více než si dokážeme představit. Co ještě objevíme?",
-        "image_prompt": "Obrázek astronoma, který sedí na vrcholu hory a pozoruje hvězdy dalekohledem s úžasným nočním nebem."
+        "text": "Na závěr: Možná nejpodivnější ze všech je opička tarsius, která dokáže otáčet hlavu o 180 stupňů!",
+        "image_prompt": "tarsius sedící na větvi s velkýma očima, dívající se přímo do kamery na pozadí tropického lesa"
       }
     ]
   }
